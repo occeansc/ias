@@ -811,7 +811,7 @@ function renderMethod() {
     <div class="row"><span class="grow"><strong>Sold as seen</strong><small>Check condition, MDM status, registration and collection terms on the lot page.</small></span></div>
   </div>
   <h3 class="sec">The five sources</h3>
-  <div class="rows">${Object.keys(NOTES).map(n => `<button type="button" class="row" data-onlysite="${esc(n)}" style="text-align:left;width:100%"><span class="grow"><strong>${esc(n)}</strong><small>${esc(plain(NOTES[n]))}</small></span><span style="font-weight:650;color:var(--accent);white-space:nowrap">${plural(lots.filter(l => l.site === n).length, "lot")}</span></button>`).join("")}</div>`;
+  <div class="rows">${[["BidSpotter","Insolvency and liquidation sales from auctioneers across the UK."],["John Pye","Timed auctions of returned, surplus and liquidated stock."],["William George","Online auctions including insolvency and asset sales."],["BTG Eddisons","Asset sales from insolvency and business closures."],["Universal Auctions Group","Trade auctions of liquidated and surplus stock."]].map(([n,d]) => `<button type="button" class="row" data-onlysite="${esc(n)}" style="text-align:left;width:100%"><span class="grow"><strong>${esc(n)}</strong><small>${esc(d)}</small></span><span style="font-weight:650;color:var(--accent);white-space:nowrap">${plural(lots.filter(l => l.site === n).length, "lot")}</span></button>`).join("")}</div>`;
 }
 
 /* ---------- Views ---------- */
@@ -1029,7 +1029,7 @@ setInterval(() => {
 }, 1000);
 
 /* ---------- Start ---------- */
-const sourceCount = new Set([...lots.map(l => l.site), ...Object.keys(NOTES)]).size;
+const sourceCount = 5;
 $("heroSub").innerHTML = `<span>${plural(lots.length, "lot")} from ${sourceCount} UK insolvency auction sites.</span><span>Snapshot ${when(DATA.updated)} UK time.</span>`;
 $("foot").innerHTML = `<p>Snapshot of ${plural(lots.length, "lot")} taken ${when(DATA.updated)} ${F.year.format(new Date(DATA.updated))}, UK time. Lots end and prices change after that, so treat the lot page as the truth.</p><p>Lot details, photos and prices belong to the auction sites linked from each lot.</p>`;
 update();

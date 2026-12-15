@@ -1065,8 +1065,8 @@ showView(location.hash.slice(1) || "lots", true);
   if(isIOS&&isSafari){
     text.textContent='Tap Share, then Add to Home Screen, to install IAS as an app shortcut.';
     btn.textContent='How';
-    setTimeout(function(){ box.hidden=false; },1200);
   }
+  setTimeout(function(){ box.hidden=false; },1200);
   btn.addEventListener('click',function(){
     if(deferred){
       deferred.prompt();
@@ -1076,6 +1076,8 @@ showView(location.hash.slice(1) || "lots", true);
       });
     }else if(isIOS){
       text.textContent='In Safari: tap the Share button at the bottom, scroll down, then tap Add to Home Screen.';
+    }else{
+      text.textContent='Use your browser menu and choose Install app or Add to Home Screen to install IAS.';
     }
   });
   close.addEventListener('click',function(){

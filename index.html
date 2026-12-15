@@ -350,7 +350,7 @@ dt{color:var(--muted)} dd{margin:0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IAS"><meta name="mobile-web-app-capable" content="yes"></head>
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IAS"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#111a38"></head>
 <body>
 
 <header class="top">
@@ -1038,52 +1038,55 @@ showView(location.hash.slice(1) || "lots", true);
 
 }).catch(() => { var e=document.getElementById('heroSub'); if(e) e.textContent='Lots are refreshing. Please reload in a moment.'; });
 </script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}</script><div id="iasInstall" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#111a38;color:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-family:Inter,system-ui,sans-serif">
-  <div style="display:flex;gap:12px;align-items:center">
-    <img src="/icon-192.png" alt="" width="44" height="44" style="border-radius:10px">
-    <div style="flex:1;min-width:0">
-      <div style="font-weight:700;font-size:15px">Install IAS</div>
-      <div id="iasInstallText" style="font-size:13px;opacity:.85;line-height:1.35">Add Insolvency Auction Search to your home screen for quick access.</div>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}</script><div id="iasInstall" hidden role="dialog" aria-label="Install IAS" style="position:fixed;left:12px;right:12px;bottom:76px;z-index:9999;max-width:340px;margin-left:auto;font-family:Inter,system-ui,sans-serif">
+  <div style="background:#fff;color:#1e293b;border-radius:20px;padding:16px;display:flex;align-items:flex-start;gap:12px;box-shadow:0 18px 45px rgba(15,23,42,.28);border:1px solid rgba(15,23,42,.08)">
+    <div style="flex-shrink:0;padding:8px;border-radius:14px;background:linear-gradient(135deg,#f1f5f9,#e2e8f0);border:1px solid rgba(255,255,255,.8)">
+      <img src="/apple-touch-icon.png" alt="" width="20" height="20" style="display:block;border-radius:5px">
     </div>
-    <button id="iasInstallBtn" style="background:#fff;color:#111a38;border:0;border-radius:999px;padding:9px 14px;font-weight:700;font-size:14px">Install</button>
-    <button id="iasInstallClose" aria-label="Dismiss" style="background:transparent;color:#fff;border:0;font-size:20px;line-height:1;padding:4px">×</button>
+    <div style="flex:1;min-width:0">
+      <p style="font-size:13px;font-weight:700;margin:0 0 2px">Install IAS</p>
+      <p id="iasInstallText" style="font-size:11px;color:#64748b;line-height:1.45;margin:0">Add to your home screen for a faster, full-screen experience, no app store needed.</p>
+      <button id="iasInstallBtn" hidden style="margin-top:10px;padding:6px 14px;border-radius:10px;background:#0f172a;color:#fff;border:0;font-size:11px;font-weight:700">Install</button>
+    </div>
+    <button id="iasInstallClose" aria-label="Dismiss" style="flex-shrink:0;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:999px;border:0;background:transparent;color:#cbd5e1;font-size:16px;line-height:1">×</button>
   </div>
 </div>
 <script>
 (function(){
+  var DISMISS_KEY='ias-install-dismissed-at',DISMISS_DAYS=14,SHOW_DELAY_MS=1800;
+  var ua=navigator.userAgent;
+  var isMobile=/iphone|ipad|ipod|android/i.test(ua);
+  var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  if(!isMobile||standalone) return;
+  try{
+    var dismissedAt=localStorage.getItem(DISMISS_KEY);
+    if(dismissedAt&&(Date.now()-Number(dismissedAt))/86400000<DISMISS_DAYS) return;
+  }catch(e){}
+  var platform=/iphone|ipad|ipod/i.test(ua)?'ios':(/android/i.test(ua)?'android':'other');
   var box=document.getElementById('iasInstall'),btn=document.getElementById('iasInstallBtn'),
       close=document.getElementById('iasInstallClose'),text=document.getElementById('iasInstallText');
-  var standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
-  if(standalone) return;
-  try{ if(localStorage.getItem('ias-install-dismissed')==='1') return; }catch(e){}
   var deferred=null;
   window.addEventListener('beforeinstallprompt',function(e){
-    e.preventDefault(); deferred=e; box.hidden=false;
+    e.preventDefault(); deferred=e;
+    if(platform!=='ios') btn.hidden=false;
   });
-  var isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
-  var isSafari=/safari/i.test(navigator.userAgent)&&!/crios|fxios|edgios/i.test(navigator.userAgent);
-  if(isIOS&&isSafari){
-    text.textContent='Tap Share, then Add to Home Screen, to install IAS as an app shortcut.';
-    btn.textContent='How';
+  if(platform==='ios'){
+    text.innerHTML='Tap <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="display:inline;vertical-align:-1px"><path d="M12 3v13M7 8l5-5 5 5M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg> then <span style="font-weight:600;color:#475569">Add to Home Screen</span> <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" style="display:inline;vertical-align:-1px"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 9v6M9 12h6"/></svg> for a faster, full-screen experience.';
   }
-  setTimeout(function(){ box.hidden=false; },1200);
-  btn.addEventListener('click',function(){
-    if(deferred){
-      deferred.prompt();
-      deferred.userChoice.then(function(c){
-        if(c&&c.outcome==='accepted'){ box.hidden=true; }
-        deferred=null;
-      });
-    }else if(isIOS){
-      text.textContent='In Safari: tap the Share button at the bottom, scroll down, then tap Add to Home Screen.';
-    }else{
-      text.textContent='Use your browser menu and choose Install app or Add to Home Screen to install IAS.';
-    }
-  });
-  close.addEventListener('click',function(){
+  setTimeout(function(){ box.hidden=false; },SHOW_DELAY_MS);
+  function dismiss(){
+    try{ localStorage.setItem(DISMISS_KEY,String(Date.now())); }catch(e){}
     box.hidden=true;
-    try{ localStorage.setItem('ias-install-dismissed','1'); }catch(e){}
+  }
+  btn.addEventListener('click',function(){
+    if(!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function(c){
+      if(c&&c.outcome==='accepted') box.hidden=true; else dismiss();
+      deferred=null;
+    });
   });
+  close.addEventListener('click',dismiss);
   window.addEventListener('appinstalled',function(){ box.hidden=true; });
 })();
 </script>

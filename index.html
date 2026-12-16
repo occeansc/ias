@@ -571,6 +571,8 @@ const CAT_IC = {
   Office: svg('<path d="M7 4v9h10M7 13v7M17 13v7M7 9h6"/>'),
   Tools: svg('<path d="M14.500 6a4 4 0 0 0-5 5L4 16.500 7.500 20l5.500-5.500a4 4 0 0 0 5-5l-2.500 2.500-3-.500-.500-3Z"/>'),
   Machinery: svg('<path d="M4 17V9h6l2 5h3V4M15 14h3v3"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/>'),
+  Gadgets: svg('<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>'),
+  Phones: svg('<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>'),
   Vehicles: svg('<path d="M3 16V7h11v9M14 10h4l3 4v2h-2M9 16h6M3 16h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>'),
   Stock: svg('<path d="m12 3 8 4v10l-8 4-8-4V7Z"/><path d="m4 7 8 4 8-4M12 11v10"/>')
 };
@@ -676,6 +678,10 @@ const CHIPS = [
   ["us", "US", () => S.country === "US", () => S.country = S.country === "US" ? "" : "US"],
   ["mac", "MacBooks", () => S.mac, () => S.mac = !S.mac],
   ["laptops", "Laptops", () => S.cats.includes("Laptops"), () => toggle(S.cats, "Laptops")],
+  ["vehicles", "Vehicles", () => S.cats.includes("Vehicles"), () => toggle(S.cats, "Vehicles")],
+  ["phones", "Phones", () => S.cats.includes("Phones"), () => toggle(S.cats, "Phones")],
+  ["gadgets", "Gadgets", () => S.cats.includes("Gadgets"), () => toggle(S.cats, "Gadgets")],
+  ["machinery", "Machinery", () => S.cats.includes("Machinery"), () => toggle(S.cats, "Machinery")],
   ["under100", "Under £100", () => S.under100, () => S.under100 = !S.under100],
   ["mixed", "Mixed job lots", () => S.mixed, () => S.mixed = !S.mixed],
   ["today", "Closing today", () => S.day === dayKey(Date.now()), () => S.day = S.day === dayKey(Date.now()) ? "" : dayKey(Date.now())],

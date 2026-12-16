@@ -1,163 +1,6 @@
 {
-  "updated": "2026-12-16T08:18:55+00:00",
+  "updated": "2026-12-16T12:11:35+00:00",
   "lots": [
-    {
-      "site": "BTG Eddisons",
-      "title": "Brother printer",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Short Notice Auction Sale - Wood & Timber Recycling Yard including VW Crafter CR35 Caged Tipper, Woodworking Machinery & Timber Stocks etc",
-      "category": "IT",
-      "location": "Newcastle Upon Tyne, Tyne & Wear",
-      "price_gbp": 10,
-      "price_type": "opening bid",
-      "ends": "2026-12-16T10:00:00Z",
-      "url": "https://auctions.eddisonsassets.com/auctions/9849/eddiso12837/lot-details/1cc2d971-dc5d-40c3-a06d-b51c010dded6",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/aa428278-f675-416a-89d4-b51c0111590d.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Buyer's premium 20% (exc. sales tax); sales tax 20%",
-      "ends_note": "Sale ends from this time, lots staggered",
-      "topPick": false
-    },
-    {
-      "site": "BTG Eddisons",
-      "title": "Eposnow till",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Short Notice Auction Sale - Wood & Timber Recycling Yard including VW Crafter CR35 Caged Tipper, Woodworking Machinery & Timber Stocks etc",
-      "category": "IT",
-      "location": "Newcastle Upon Tyne, Tyne & Wear",
-      "price_gbp": 50,
-      "price_type": "opening bid",
-      "ends": "2026-12-16T10:00:00Z",
-      "url": "https://auctions.eddisonsassets.com/auctions/9849/eddiso12837/lot-details/ad45b971-4b0c-4ca4-a42e-b51c010de449",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/7de2d2b3-dd45-46e9-9207-b51c01117d25.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Buyer's premium 20% (exc. sales tax); sales tax 20%",
-      "ends_note": "Sale ends from this time, lots staggered",
-      "topPick": false
-    },
-    {
-      "site": "BTG Eddisons",
-      "title": "VW Crafter CR35 Blue Motion Technology 2.0TDi caged tipper, registration KXZ9145",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Short Notice Auction Sale - Wood & Timber Recycling Yard including VW Crafter CR35 Caged Tipper, Woodworking Machinery & Timber Stocks etc",
-      "category": "Vehicles",
-      "location": "Newcastle Upon Tyne, Tyne & Wear",
-      "price_gbp": 2000,
-      "price_type": "current bid",
-      "ends": "2026-12-16T10:00:00Z",
-      "url": "https://auctions.eddisonsassets.com/auctions/9849/eddiso12837/lot-details/85f876da-39e7-4870-9ba0-b51c010ddab1",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/a876ae4b-7fa8-4c92-a22a-b51c0110fec0.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Buyer's premium 20% (exc. sales tax); sales tax 20%",
-      "ends_note": "Sale ends from this time, lots staggered",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "Quantity of timber stocks",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Wood & Timber Recycling Yard, By Order of the Liquidator",
-      "category": "Stock",
-      "location": "Newcastle upon Tyne",
-      "price_gbp": 800,
-      "price_type": "opening bid",
-      "ends": "2026-12-16T10:01:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/eddisons/catalogue-id-eddiso12837/lot-8496b68f-9633-469e-be36-b51c010ddb13",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/a2848a3d-9d73-4de3-bf66-b51c01111976.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online bidding fee)",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "Wadkin woodworking machinery",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Wood & Timber Recycling Yard, By Order of the Liquidator",
-      "category": "Machinery",
-      "location": "Newcastle upon Tyne",
-      "price_gbp": 100,
-      "price_type": "opening bid",
-      "ends": "2026-12-16T10:04:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/eddisons/catalogue-id-eddiso12837/lot-b8b44c0f-743e-4bb5-9777-b51c010dde00",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/0b13801e-2472-44ee-8bd4-b51c01114f62.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online bidding fee)",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "DeWalt tools",
-      "auctioneer": "BTG Eddisons",
-      "sale": "Wood & Timber Recycling Yard, By Order of the Liquidator",
-      "category": "Tools",
-      "location": "Newcastle upon Tyne",
-      "price_gbp": 50,
-      "price_type": "current bid",
-      "ends": "2026-12-16T10:12:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/eddisons/catalogue-id-eddiso12837/lot-68713508-4a78-47d7-a16a-b51c010de59c",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eddiso12837/images/4236cdf8-fc80-442b-915a-b51c0111832d.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online bidding fee)",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "2024 JAC CPQYD25 Dual Fuel Forklift, 3 Stage Lift Mast, Side Shift",
-      "auctioneer": "Dunn Bros",
-      "sale": "Dunn Bros sale ending 16 Dec 2026",
-      "category": "Machinery",
-      "location": "Henlade, Taunton",
-      "price_gbp": 3300,
-      "price_type": "current bid",
-      "ends": "2026-12-16T10:56:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/dunnbros/catalogue-id-dunn-b10055/lot-b6f6806c-314d-4bdd-b891-b5160141b00a",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/dunn-b10055/images/55501e0f-a0f7-4d4f-af43-b52000f38f30.jpg?h=175",
-      "premium_pct": 20,
-      "premium_vat": true,
-      "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "APC UPS",
-      "auctioneer": "EAMA Group",
-      "sale": "EAMA sale ending 16 Dec 2026",
-      "category": "IT",
-      "location": "See lot description",
-      "price_gbp": 500,
-      "price_type": "current bid",
-      "ends": "2026-12-16T10:56:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/eamagroup/catalogue-id-eama-g11992/lot-1561b2ce-1322-491a-be28-b51600e18c97",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eama-g11992/images/1447a6d2-d7c2-4cb3-860a-b51600e18d6e.jpg?h=175",
-      "premium_pct": 22,
-      "premium_vat": true,
-      "premium_note": "Commissions 22% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false
-    },
-    {
-      "site": "BidSpotter",
-      "title": "Bulk Logitech headsets",
-      "auctioneer": "EAMA Group",
-      "sale": "EAMA sale ending 16 Dec 2026",
-      "category": "Stock",
-      "location": "See lot description",
-      "price_gbp": 20,
-      "price_type": "opening bid",
-      "ends": "2026-12-16T10:56:00Z",
-      "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/eamagroup/catalogue-id-eama-g11992/lot-6c8292e9-b623-4b38-8ab1-b51601024e3b",
-      "image": "https://cdn.globalauctionplatform.com/auctions-2026/eama-g11992/images/48ab13b6-5136-466f-a047-b51601024ed5.jpg?h=175",
-      "premium_pct": 22,
-      "premium_vat": true,
-      "premium_note": "Commissions 22% ex VAT (includes buyer's premium and online commission)",
-      "topPick": true,
-      "pickReason": "Bulk Logitech headsets at £20 at last check, 22% premium plus VAT, closing today Wed 16 Dec 10:56 UK, so act fast."
-    },
     {
       "site": "John Pye",
       "title": "HYPER USB-C HUB 10-IN-1 USB DOCK FOR MACBOOK M1 M2 PRO/AIR, RRP £152",
@@ -174,7 +17,7 @@
       "premium_vat": true,
       "premium_note": "25% Buyers Premium on hammer. VAT is payable on hammer, Buyers Premium, and delivery (unless stated otherwise).",
       "topPick": true,
-      "pickReason": "£14 at last check against £152 RRP in the title, 25% premium plus VAT, closing today Wed 16 Dec 14:00 UK."
+      "pickReason": "£14 at last check against £152 RRP in the title, 25% premium plus VAT, closing today Wed 16 Dec 14:00 UK, so act fast."
     },
     {
       "site": "John Pye",
@@ -242,7 +85,8 @@
       "premium_pct": 26,
       "premium_vat": null,
       "premium_note": "Buyer's premium: 26% stated on lot page (crawled 10 Dec 2026); VAT on premium not stated there",
-      "topPick": false
+      "topPick": true,
+      "pickReason": "£27 opening bid at last check against £155 RRP in the title, 26% premium, closing today Wed 16 Dec 14:00 UK."
     },
     {
       "site": "John Pye",
@@ -510,8 +354,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -580,8 +424,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -683,8 +527,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -701,8 +545,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -719,8 +563,8 @@
       "premium_pct": 20,
       "premium_vat": true,
       "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online commission); factory reset wording confirmed on listing",
-      "topPick": true,
       "mdm": "Factory reset, cleared of previous users/enterprises",
+      "topPick": true,
       "pickReason": "2024 MacBook Air M3 at £260 at last check, listing confirms factory reset and cleared, 20% premium plus VAT, closing Thu 17 Dec 14:05 UK."
     },
     {
@@ -738,8 +582,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -756,8 +600,8 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
-      "topPick": false,
-      "mdm": "MDM not stated"
+      "mdm": "MDM not stated",
+      "topPick": false
     },
     {
       "site": "BidSpotter",
@@ -911,7 +755,7 @@
       "image": "https://www.eddisonsassets.com/images/fill/460x275/sg/18064.jpg",
       "premium_pct": null,
       "premium_vat": null,
-      "premium_note": "Buyer's premium not stated on the Eddisons listing page re-checked 16 Dec 2026 08:16 UK; no price shown there either; check lot page/terms before bidding",
+      "premium_note": "Buyer's premium not stated on the Eddisons listing page re-checked 16 Dec 2026 12:08 UK; no price shown there either; check lot page/terms before bidding",
       "ends_note": "Sale ends from this time, lots staggered",
       "topPick": false
     },
@@ -983,6 +827,24 @@
       "premium_pct": 15,
       "premium_vat": true,
       "premium_note": "Buyer's premium 15% (exc. sales tax); sales tax 20% (same sale as Peugeot lot in dataset); no price shown on sale page re-checked 15 Dec 2026 20:16 UK, by order of joint liquidators",
+      "ends_note": "Sale ends from this time, lots staggered",
+      "topPick": false
+    },
+    {
+      "site": "BTG Eddisons",
+      "title": "Commercial Vehicles, Tooling & Catering Equipment",
+      "auctioneer": "BTG Eddisons",
+      "sale": "Commercial Vehicles, Tooling & Catering Equipment",
+      "category": "Tools",
+      "location": "Scunthorpe",
+      "price_gbp": null,
+      "price_type": "opening bid",
+      "ends": "2027-01-07T13:00:00Z",
+      "url": "https://www.eddisonsassets.com/assets-for-sale/commercial-vehicles-tooling-and-catering-equipment",
+      "image": "https://www.eddisonsassets.com/images/fill/460x275/6981544a-islam-property-group/2-1.jpg",
+      "premium_pct": null,
+      "premium_vat": null,
+      "premium_note": "Buyer's premium not stated on the Eddisons listing page checked 16 Dec 2026 12:09 UK; no price shown there either; check lot page/terms before bidding",
       "ends_note": "Sale ends from this time, lots staggered",
       "topPick": false
     },
@@ -1092,14 +954,6 @@
   "john_pye_auctions": [
     {
       "site": "John Pye",
-      "title": "Vehicle Auction, Bo'ness (Edinburgh)",
-      "category": "Vehicles",
-      "location": "Bo'ness / Edinburgh",
-      "ends": "2026-12-16T10:00:00Z",
-      "url": "https://www.johnpye.co.uk/auctions/10290-2/"
-    },
-    {
-      "site": "John Pye",
       "title": "Vehicle Auction, Nottingham",
       "category": "Vehicles",
       "location": "Nottingham",
@@ -1164,11 +1018,83 @@
     },
     {
       "site": "John Pye",
+      "title": "Vehicle Auction, Leeds",
+      "category": "Vehicles",
+      "location": "Leeds",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Nottingham",
+      "category": "Vehicles",
+      "location": "Nottingham",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Hull",
+      "category": "Vehicles",
+      "location": "Hull",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Peterborough",
+      "category": "Vehicles",
+      "location": "Peterborough",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, South Wales",
+      "category": "Vehicles",
+      "location": "South Wales",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Brentwood",
+      "category": "Vehicles",
+      "location": "Brentwood",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Stapleford",
+      "category": "Vehicles",
+      "location": "Stapleford",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Vehicle Auction, Mitcham",
+      "category": "Vehicles",
+      "location": "Mitcham",
+      "ends": "2026-12-18T10:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
       "title": "General Auction, Edinburgh, Saleroom 20, Home Delivery (tablets, laptops, photography, consoles)",
       "category": "IT",
       "location": "Bo'ness / Edinburgh",
       "ends": "2026-12-18T13:00:00Z",
       "url": "https://www.johnpye.co.uk/auctions/general-auction-edinburgh-saleroom-20-home-delivery-2/"
+    },
+    {
+      "site": "John Pye",
+      "title": "General Auction, Nottingham, Saleroom 4, Collection or Delivery (large screen smart TVs, white goods, power banks)",
+      "category": "Stock",
+      "location": "Nottingham",
+      "ends": "2026-12-18T15:00:00Z",
+      "url": null
     },
     {
       "site": "John Pye",

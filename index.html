@@ -143,7 +143,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;font-op
 .nophoto svg{width:34px;height:34px;stroke-width:1.4}
 .nophoto span{font-size:11.5px;line-height:1.25}
 .body{padding:10px 12px 10px;display:flex;flex-direction:column;min-width:0}
-.lot h3{font:600 16px/1.3 var(--serif);letter-spacing:-.008em;font-optical-sizing:auto;margin:0 38px 0 0}
+.lot h3{font:600 16px/1.3 var(--serif);letter-spacing:-.008em;font-optical-sizing:auto;margin:0 82px 0 0}
 .lot h3 button{text-align:left;font-weight:inherit;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
 .figure{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:7px;margin-top:5px}
 .price{font:700 24px/1.15 var(--sans);letter-spacing:-.025em;font-variant-numeric:tabular-nums}
@@ -171,6 +171,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;font-op
 .save svg{width:20px;height:20px}
 .save[aria-pressed="true"]{color:var(--accent)}
 .save[aria-pressed="true"] svg{fill:currentColor}
+.share{position:absolute;top:4px;right:44px;width:40px;height:40px;display:grid;place-items:center;color:var(--muted);border-radius:12px}
+.share svg{width:19px;height:19px}
+.share:active{color:var(--accent)}
 .lot.ended .ph,.lot.ended .body>*:not(.when),.lot.ended .pick{opacity:.5}
 .was{font-size:12px;font-weight:600;color:var(--warn)}
 
@@ -320,6 +323,7 @@ dt{color:var(--muted)} dd{margin:0}
   .src{padding-top:10px}
   .mdm,.pick{padding:9px 15px}
   .save{top:8px;right:8px;background:var(--surface);box-shadow:0 2px 10px -3px rgba(10,14,30,.4)}
+  .share{top:8px;right:52px;background:var(--surface);box-shadow:0 2px 10px -3px rgba(10,14,30,.4)}
   .steps{grid-template-columns:1fr 1fr;gap:12px}
   .filters{left:50%;right:auto;width:520px;translate:-50% 105%}
   .filters.open{translate:-50% 0}
@@ -552,6 +556,7 @@ const IC = {
   x: svg('<path d="m6 6 12 12M18 6 6 18"/>'),
   cal: svg('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M12 13v4M10 15h4"/>'),
   gavel: svg('<path d="m13 11 7 7M14.500 4.500l5 5M8.500 10.500l5 5M11.500 7.500l5 5M3 21h9"/>'),
+  share: svg('<path d="M12 15V4M7.500 8.500 12 4l4.500 4.500"/><path d="M5 12.500V19a1.500 1.500 0 0 0 1.500 1.500h11A1.500 1.500 0 0 0 19 19v-6.500"/>'),
   star: svg('<path d="m12 3 2.700 5.500 6 .900-4.300 4.200 1 6-5.400-2.800L6.600 19.600l1-6L3.300 9.400l6-.900Z"/>')
 };
 const CAT_IC = {
@@ -639,6 +644,7 @@ const premiumLabel = l => l.premium_pct == null
   ? "Not stated on listing"
   : `${pctFmt(l.premium_pct)}%${l.premium_vat === true ? " + VAT" : l.premium_vat === false ? ", no VAT on premium" : ""}${l.premium_note ? ` (${l.premium_note})` : ""}`;
 const premiumTag = l => l.premium_pct == null ? "" : `<span class="ptype">+${pctFmt(l.premium_pct)}% premium${l.premium_vat === true ? " + VAT" : ""}</span>`;
+const shareBtn = l => `<button class="share" type="button" data-share="${esc(l.id)}" aria-label="Share this lot" title="Share">${IC.share}</button>`;
 const saveBtn = l => `<button class="save" type="button" data-save="${esc(l.id)}" aria-pressed="${!!saved[l.id]}" aria-label="${saved[l.id] ? "Remove from saved" : "Save lot"}">${IC.heart}</button>`;
 
 function card(l) {
@@ -653,7 +659,7 @@ function card(l) {
     </div>
     ${l.topPick ? `<div class="pick">${IC.star}<span><b>Top pick</b>${l.pickReason ? ": " + esc(plain(l.pickReason)) : ""}</span></div>` : ""}
     ${l.laptop ? `<div class="mdm ${l.mdmOk ? "ok" : "warn"}">${l.mdmOk ? IC.ok : IC.warn}${mdmText(l)}</div>` : ""}
-    ${saveBtn(l)}
+    ${shareBtn(l)}${saveBtn(l)}
   </article>`;
 }
 
@@ -893,6 +899,7 @@ function openDetail(id) {
     <div class="d-foot">
       <button type="button" class="btn icon" data-save="${esc(l.id)}" aria-pressed="${!!saved[l.id]}" aria-label="Save lot">${IC.heart}</button>
       ${l.end != null && !ended(l) ? `<button type="button" class="btn icon" data-act="ics" aria-label="Add closing time to calendar" title="Add closing time to calendar">${IC.cal}</button>` : ""}
+      <button type="button" class="btn icon" data-share="${esc(l.id)}" aria-label="Share this lot" title="Share">${IC.share}</button>
       <a class="btn primary" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">Open lot on ${esc(l.site)}${IC.out}</a>
     </div>`;
   calc();
@@ -944,6 +951,28 @@ function toast(msg) {
   ($("detail").open ? $("detail") : document.body).append(t);
   clearTimeout(toastTimer); toastTimer = setTimeout(() => t.hidden = true, 1800);
 }
+async function shareLot(id) {
+  const l = byId.get(id);
+  if (!l) return;
+  const url = safeUrl(l.url) === "#" ? location.origin + "/" : l.url;
+  const bits = [l.site];
+  if (l.price_gbp != null) bits.push(money(l.price_gbp) + (l.price_type ? " " + plain(l.price_type) : ""));
+  if (l.end != null) bits.push("ends " + when(l.end) + " UK time");
+  const text = plain(l.title) + "\n" + bits.join(", ");
+  if (navigator.share) {
+    try { await navigator.share({title: plain(l.title), text, url}); return; }
+    catch (e) { if (e && e.name === "AbortError") return; }
+  }
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(url);
+    else {
+      const ta = document.createElement("textarea");
+      ta.value = url; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove();
+    }
+    toast("Link copied");
+  } catch { toast("Could not copy link"); }
+}
 function toggleSave(id) {
   const l = byId.get(id);
   if (saved[id]) delete saved[id];
@@ -981,6 +1010,7 @@ document.addEventListener("click", e => {
     if (t.getAttribute("href")?.startsWith("#")) { e.preventDefault(); go(t.getAttribute("href").slice(1)); }
     return;
   }
+  if (d.share != null) return shareLot(d.share);
   if (d.save != null) return toggleSave(d.save);
   if (d.act) return ACTS[d.act]?.();
   if (d.open) return openDetail(d.open);

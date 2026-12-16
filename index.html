@@ -681,7 +681,6 @@ const CHIPS = [
   ["vehicles", "Vehicles", () => S.cats.includes("Vehicles"), () => toggle(S.cats, "Vehicles")],
   ["phones", "Phones", () => S.cats.includes("Phones"), () => toggle(S.cats, "Phones")],
   ["gadgets", "Gadgets", () => S.cats.includes("Gadgets"), () => toggle(S.cats, "Gadgets")],
-  ["machinery", "Machinery", () => S.cats.includes("Machinery"), () => toggle(S.cats, "Machinery")],
   ["under100", "Under £100", () => S.under100, () => S.under100 = !S.under100],
   ["mixed", "Mixed job lots", () => S.mixed, () => S.mixed = !S.mixed],
   ["today", "Closing today", () => S.day === dayKey(Date.now()), () => S.day = S.day === dayKey(Date.now()) ? "" : dayKey(Date.now())],

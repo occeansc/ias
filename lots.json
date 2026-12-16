@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:18:38+00:00",
+  "updated": "2026-12-16T08:18:55+00:00",
   "lots": [
     {
       "site": "BTG Eddisons",
@@ -156,11 +156,11 @@
       "premium_vat": true,
       "premium_note": "Commissions 22% ex VAT (includes buyer's premium and online commission)",
       "topPick": true,
-      "pickReason": "Bulk Logitech headsets at \u00a320 opening bid, 22% premium plus VAT, closing Wed 16 Dec 10:56 UK."
+      "pickReason": "Bulk Logitech headsets at £20 at last check, 22% premium plus VAT, closing today Wed 16 Dec 10:56 UK, so act fast."
     },
     {
       "site": "John Pye",
-      "title": "HYPER USB-C HUB 10-IN-1 USB DOCK FOR MACBOOK M1 M2 PRO/AIR, RRP \u00a3152",
+      "title": "HYPER USB-C HUB 10-IN-1 USB DOCK FOR MACBOOK M1 M2 PRO/AIR, RRP £152",
       "auctioneer": "John Pye",
       "sale": "General Auction | Edinburgh | Saleroom 34 | Home Delivery",
       "category": "IT",
@@ -174,7 +174,7 @@
       "premium_vat": true,
       "premium_note": "25% Buyers Premium on hammer. VAT is payable on hammer, Buyers Premium, and delivery (unless stated otherwise).",
       "topPick": true,
-      "pickReason": "\u00a314 at last check against \u00a3152 RRP in the title, 25% premium plus VAT, closing Wed 16 Dec 14:00 UK."
+      "pickReason": "£14 at last check against £152 RRP in the title, 25% premium plus VAT, closing today Wed 16 Dec 14:00 UK."
     },
     {
       "site": "John Pye",
@@ -191,8 +191,7 @@
       "premium_pct": 25,
       "premium_vat": true,
       "premium_note": "25% Buyers Premium on hammer. VAT is payable on hammer, Buyers Premium, and delivery (unless stated otherwise).",
-      "topPick": true,
-      "pickReason": "Mixed tech and gaming quantity lot at \u00a319 at last check, 25% premium plus VAT, closing Wed 16 Dec 14:00 UK."
+      "topPick": false
     },
     {
       "site": "John Pye",
@@ -230,19 +229,19 @@
     },
     {
       "site": "William George",
-      "title": "RRP \u00a3155 - Maya Hot Pink Floral Embellished Tiered Maxi Dress With Tie Back - Size 22 | #217",
+      "title": "RRP £155 - Maya Hot Pink Floral Embellished Tiered Maxi Dress With Tie Back - Size 22 | #217",
       "auctioneer": "William George",
       "sale": "Fashion sale ending 16 Dec 2026",
       "category": "Stock",
       "location": "Multiple Sites",
-      "price_gbp": null,
+      "price_gbp": 27,
       "price_type": "opening bid",
       "ends": "2026-12-16T14:00:00Z",
       "url": "https://www.williamgeorge.com/catalogue/lot/970993-rrp-ps155-maya-hot-pink-floral-embellished-tiered-maxi-dress-with-tie",
       "image": null,
-      "premium_pct": null,
+      "premium_pct": 26,
       "premium_vat": null,
-      "premium_note": "Premium not stated in search snippet checked 15 Dec 2026; price not exposed in snippet, check lot page",
+      "premium_note": "Buyer's premium: 26% stated on lot page (crawled 10 Dec 2026); VAT on premium not stated there",
       "topPick": false
     },
     {
@@ -278,7 +277,25 @@
       "premium_vat": true,
       "premium_note": "25% Buyers Premium on hammer. VAT is payable on hammer, Buyers Premium, and delivery (unless stated otherwise).",
       "topPick": true,
-      "pickReason": "Gigabyte 27 inch gaming monitor at \u00a342 at last check, 25% premium plus VAT, closing Wed 16 Dec 18:00 UK."
+      "pickReason": "Gigabyte 27 inch gaming monitor at £42 at last check, 25% premium plus VAT, closing today Wed 16 Dec 18:00 UK."
+    },
+    {
+      "site": "William George",
+      "title": "Baby Winter Sleeping Bag Children's Sleeping Bag 2.5 Tog Lb6 sku-4579",
+      "auctioneer": "William George",
+      "sale": "Brand New Retail Surplus & Liquidated Stock | No VAT on Hammer",
+      "category": "Stock",
+      "location": "Cleckheaton",
+      "price_gbp": 3.6,
+      "price_type": "opening bid",
+      "ends": "2026-12-16T19:00:00Z",
+      "url": "https://www.williamgeorge.com/catalogue/lot/976373-baby-winter-sleeping-bag-childrens-sleeping-bag-25-tog-lb6-sku-4579",
+      "image": null,
+      "premium_pct": 26,
+      "premium_vat": true,
+      "premium_note": "Buyer's Premium: 26% plus VAT; no VAT on hammer",
+      "ends_note": "Sale ends from this time, lots staggered",
+      "topPick": false
     },
     {
       "site": "William George",
@@ -389,7 +406,7 @@
     },
     {
       "site": "John Pye",
-      "title": "MSI MAG 325QF E18V 32 INCH GAMING MONITOR, RRP \u00a3193",
+      "title": "MSI MAG 325QF E18V 32 INCH GAMING MONITOR, RRP £193",
       "auctioneer": "John Pye",
       "sale": "General Auction | Marchington | Saleroom 13 | Home Delivery",
       "category": "IT",
@@ -402,7 +419,8 @@
       "premium_pct": 25,
       "premium_vat": true,
       "premium_note": "25% Buyers Premium on hammer. VAT is payable on hammer, Buyers Premium, and delivery (unless stated otherwise).",
-      "topPick": false
+      "topPick": true,
+      "pickReason": "MSI 32 inch gaming monitor at £72 at last check against £193 RRP in the title, 25% premium plus VAT, closing today Wed 16 Dec 20:00 UK."
     },
     {
       "site": "BTG Eddisons",
@@ -439,7 +457,7 @@
       "premium_note": "Buyer's premium 15% (exc. sales tax); sales tax 20%",
       "ends_note": "Sale ends from this time, lots staggered",
       "topPick": true,
-      "pickReason": "Makita cordless tools at \u00a310 at last check, 15% premium plus VAT, closing Thu 17 Dec 10:00 UK."
+      "pickReason": "Makita cordless tools at £10 at last check, 15% premium plus VAT, closing Thu 17 Dec 10:00 UK."
     },
     {
       "site": "BTG Eddisons",
@@ -465,7 +483,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "IT",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 16,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -475,7 +493,7 @@
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
       "topPick": true,
-      "pickReason": "Ten monitors at \u00a316 before 18% premium plus VAT, a boring mixed IT lot closing Thu 17 Dec 14:00 UK."
+      "pickReason": "Ten monitors at £16 at last check before 18% premium plus VAT, a boring mixed IT lot closing Thu 17 Dec 14:00 UK."
     },
     {
       "site": "BidSpotter",
@@ -483,7 +501,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 400,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -501,7 +519,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "IT",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 18,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -511,7 +529,7 @@
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
       "topPick": true,
-      "pickReason": "Six Samsung monitors with stands at \u00a318 before 18% premium plus VAT, closing Thu 17 Dec 14:00 UK."
+      "pickReason": "Six Samsung monitors with stands at £18 at last check before 18% premium plus VAT, closing Thu 17 Dec 14:00 UK."
     },
     {
       "site": "BidSpotter",
@@ -519,7 +537,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Electronics",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 180,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -536,7 +554,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Office",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 40,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -553,7 +571,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 35,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -571,7 +589,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Electronics",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 100,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -588,7 +606,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Electronics",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 50,
       "price_type": "current bid",
       "ends": "2026-12-17T14:00:00Z",
@@ -597,6 +615,23 @@
       "premium_pct": 18,
       "premium_vat": true,
       "premium_note": "Commissions 18% ex VAT (includes buyer's premium and online commission)",
+      "topPick": false
+    },
+    {
+      "site": "William George",
+      "title": "3.30 ct Untreated Purplish-Pink Spinel — Heart Cut — Certified",
+      "auctioneer": "William George",
+      "sale": "Antique auction, 17 December 2026",
+      "category": "Collectables",
+      "location": "Multiple sites",
+      "price_gbp": 360,
+      "price_type": "opening bid",
+      "ends": "2026-12-17T14:00:00Z",
+      "url": "https://www.williamgeorge.com/catalogue/lot/957121-330-ct-untreated-purplish-pink-spinel-heart-cut-certified",
+      "image": null,
+      "premium_pct": 26,
+      "premium_vat": null,
+      "premium_note": "Buyer's premium: 26% stated in snippet (crawled 10 Dec 2026); VAT on premium not stated there",
       "topPick": false
     },
     {
@@ -614,23 +649,6 @@
       "premium_pct": 26,
       "premium_vat": null,
       "premium_note": "Buyer's premium: 26% stated on lot page (crawled 10 Dec 2026); VAT on premium not stated there",
-      "topPick": false
-    },
-    {
-      "site": "William George",
-      "title": "3.30 ct Untreated Purplish-Pink Spinel \u2014 Heart Cut \u2014 Certified",
-      "auctioneer": "William George",
-      "sale": "Antique auction, 17 December 2026",
-      "category": "Collectables",
-      "location": "Multiple sites",
-      "price_gbp": 360,
-      "price_type": "opening bid",
-      "ends": "2026-12-17T14:00:00Z",
-      "url": "https://www.williamgeorge.com/catalogue/lot/957121-330-ct-untreated-purplish-pink-spinel-heart-cut-certified",
-      "image": null,
-      "premium_pct": 26,
-      "premium_vat": null,
-      "premium_note": "Buyer's premium: 26% stated in snippet (crawled 10 Dec 2026); VAT on premium not stated there",
       "topPick": false
     },
     {
@@ -656,7 +674,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 110,
       "price_type": "current bid",
       "ends": "2026-12-17T14:03:00Z",
@@ -674,7 +692,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 26,
       "price_type": "current bid",
       "ends": "2026-12-17T14:04:00Z",
@@ -688,7 +706,7 @@
     },
     {
       "site": "BidSpotter",
-      "title": "1 x Apple MacBook Air 13.6 Inch Laptop \u2013 Model A3113 2024 (M3, 8GB/256GB)",
+      "title": "1 x Apple MacBook Air 13.6 Inch Laptop – Model A3113 2024 (M3, 8GB/256GB)",
       "auctioneer": "In2Corporate Ltd",
       "sale": "17th Dec: HUGE GENERAL AUCTION",
       "category": "Laptops",
@@ -703,7 +721,7 @@
       "premium_note": "Commissions 20% ex VAT (includes buyer's premium and online commission); factory reset wording confirmed on listing",
       "topPick": true,
       "mdm": "Factory reset, cleared of previous users/enterprises",
-      "pickReason": "2024 MacBook Air M3 at \u00a3260 at last check, listing confirms factory reset and cleared, 20% premium plus VAT, closing Thu 17 Dec 14:05 UK."
+      "pickReason": "2024 MacBook Air M3 at £260 at last check, listing confirms factory reset and cleared, 20% premium plus VAT, closing Thu 17 Dec 14:05 UK."
     },
     {
       "site": "BidSpotter",
@@ -711,7 +729,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 80,
       "price_type": "current bid",
       "ends": "2026-12-17T14:05:00Z",
@@ -729,7 +747,7 @@
       "auctioneer": "JPS Chartered Surveyors",
       "sale": "IT & Electronics Sale, ending 17 December 2026",
       "category": "Laptops",
-      "location": "Manchester, Greater Manchester",
+      "location": "Whitefield, Manchester",
       "price_gbp": 35,
       "price_type": "current bid",
       "ends": "2026-12-17T14:06:00Z",
@@ -811,6 +829,23 @@
     },
     {
       "site": "William George",
+      "title": "Garden-Warbler Antique Photo Gravure Print Charles Stonham & L.M. Medland-35",
+      "auctioneer": "William George",
+      "sale": "No Reserve Antique Maps & Prints",
+      "category": "Collectables",
+      "location": "Bury",
+      "price_gbp": 6,
+      "price_type": "opening bid",
+      "ends": "2026-12-17T19:00:00Z",
+      "url": "https://www.williamgeorge.com/catalogue/lot/965705-garden-warbler-antique-photo-gravure-print-charles-stonham-lm-medland-35",
+      "image": null,
+      "premium_pct": 26,
+      "premium_vat": null,
+      "premium_note": "Buyer's premium: 26% stated in snippet (crawled 11 Dec 2026); VAT on premium not stated there",
+      "topPick": false
+    },
+    {
+      "site": "William George",
       "title": "Lapageria or Chilean Bellflower Antique Edwardian Robert Thompson Print-12",
       "auctioneer": "William George",
       "sale": "No Reserve Antique Maps & Prints",
@@ -875,8 +910,8 @@
       "url": "https://www.eddisonsassets.com/assets-for-sale/mercedes-benz-cla-amg-20-coupe-35-4matic-4dr-tip-auto-2020",
       "image": "https://www.eddisonsassets.com/images/fill/460x275/sg/18064.jpg",
       "premium_pct": null,
-      "premium_vat": false,
-      "premium_note": "Buyer's premium not stated on the Eddisons listing page re-checked 15 Dec 2026 16:18 UK; no price shown there either; check lot page/terms before bidding",
+      "premium_vat": null,
+      "premium_note": "Buyer's premium not stated on the Eddisons listing page re-checked 16 Dec 2026 08:16 UK; no price shown there either; check lot page/terms before bidding",
       "ends_note": "Sale ends from this time, lots staggered",
       "topPick": false
     },
@@ -987,7 +1022,7 @@
     },
     {
       "site": "John Pye",
-      "title": "SWF KX-T1501 SINGLE HEAD EMBROIDERY MACHINE, RRP \u00a315,992 PLUS VAT",
+      "title": "SWF KX-T1501 SINGLE HEAD EMBROIDERY MACHINE, RRP £15,992 PLUS VAT",
       "auctioneer": "John Pye",
       "sale": "John Pye general / offsite sale",
       "category": "Machinery",
@@ -1004,7 +1039,7 @@
     },
     {
       "site": "William George",
-      "title": "10 x STAR BIT SET - 3/8INCH DRIVE 7PC, RRP per unit \u00a313.75",
+      "title": "10 x STAR BIT SET - 3/8INCH DRIVE 7PC, RRP per unit £13.75",
       "auctioneer": "William George",
       "sale": "Liquidation of NAPA / Carlyle Tools - Brand new in retail packaging",
       "category": "Tools",
@@ -1089,6 +1124,14 @@
     },
     {
       "site": "John Pye",
+      "title": "General Auction, Marchington, Premium Room, Home Delivery",
+      "category": "Stock",
+      "location": "Marchington",
+      "ends": "2026-12-16T19:30:00Z",
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-marchington-premium-room-home-delivery/"
+    },
+    {
+      "site": "John Pye",
       "title": "General Auction, Marchington, Saleroom 13, Home Delivery (Lego, toys, clothing, console games)",
       "category": "Stock",
       "location": "Marchington",
@@ -1101,6 +1144,14 @@
       "category": "Stock",
       "location": "Nottingham",
       "ends": "2026-12-17T14:00:00Z",
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-nottingham-saleroom-5-home-delivery/"
+    },
+    {
+      "site": "John Pye",
+      "title": "Luxury Auction, Nottingham, Jewellery, Home Delivery",
+      "category": "Stock",
+      "location": "Nottingham",
+      "ends": "2026-12-17T15:00:00Z",
       "url": null
     },
     {
@@ -1109,7 +1160,7 @@
       "category": "Stock",
       "location": "Nottingham",
       "ends": "2026-12-17T18:00:00Z",
-      "url": null
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-nottingham-saleroom-3-home-delivery-2/"
     },
     {
       "site": "John Pye",
@@ -1121,7 +1172,15 @@
     },
     {
       "site": "John Pye",
-      "title": "General Auction, Nationwide, Premium Tech, Home Delivery (Apple, Samsung, laptops, PCs; preview, starts 16 Dec)",
+      "title": "Watch Auction, Nottingham, Luxury and Designer, Home Delivery",
+      "category": "Stock",
+      "location": "Nottingham",
+      "ends": "2026-12-18T18:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "General Auction, Nationwide, Premium Tech, Home Delivery (Apple, Samsung, laptops, PCs; preview, starts 16 Dec evening)",
       "category": "IT",
       "location": "Nationwide",
       "ends": "2026-12-18T19:00:00Z",
@@ -1133,7 +1192,23 @@
       "category": "Stock",
       "location": "Nottingham",
       "ends": "2026-12-18T20:00:00Z",
-      "url": null
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-nottingham-premium-room-home-delivery-3/"
+    },
+    {
+      "site": "John Pye",
+      "title": "General Auction, Marchington, Saleroom 14, Home Delivery (preview, starts 16 Dec evening)",
+      "category": "Stock",
+      "location": "Marchington",
+      "ends": "2026-12-19T11:00:00Z",
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-marchington-saleroom-14-home-delivery/"
+    },
+    {
+      "site": "John Pye",
+      "title": "General Auction, Marchington, Saleroom 13, Home Delivery (preview, starts 16 Dec evening)",
+      "category": "Stock",
+      "location": "Marchington",
+      "ends": "2026-12-19T19:00:00Z",
+      "url": "https://www.johnpye.co.uk/auctions/general-auction-marchington-saleroom-13-home-delivery/"
     },
     {
       "site": "John Pye",
@@ -1174,6 +1249,22 @@
       "location": "Falkirk",
       "ends": "2027-01-08T16:00:00Z",
       "url": "https://www.johnpye.co.uk/auctions/an-online-auction-of-the-contents-of-a-book-binding-conservation-and-book-repairs-company/"
+    },
+    {
+      "site": "John Pye",
+      "title": "Online Auction of Forklifts, Reach Trucks and Pallet Trucks, Phase 3, on behalf of the administrators of Headlam Group Plc",
+      "category": "Machinery",
+      "location": "UK (viewing by appointment)",
+      "ends": "2027-01-15T11:00:00Z",
+      "url": null
+    },
+    {
+      "site": "John Pye",
+      "title": "Online Auction of Forklifts, Reach Trucks and Pallet Trucks, Phase 4, on behalf of the administrators of Headlam Group Plc",
+      "category": "Machinery",
+      "location": "UK (viewing by appointment)",
+      "ends": "2027-01-15T13:00:00Z",
+      "url": null
     }
   ],
   "site_notes": {

@@ -1,6 +1,6 @@
-const C = 'ias-v3';
+const C = 'ias-v4';
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(C).then(c => c.addAll(['/manifest.webmanifest', '/logo.png', '/icon-512.png'])));
+  e.waitUntil(caches.open(C).then(c => c.addAll(['/manifest.webmanifest', '/logo.png', '/icon-512.png','/fonts/source-serif-4.woff2','/fonts/inter.woff2'])));
   self.skipWaiting();
 });
 self.addEventListener('activate', e => {

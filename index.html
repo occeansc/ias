@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#111a38">
-<meta name="description" content="Search UK insolvency and liquidation auction lots from BidSpotter, John Pye, William George, BTG Eddisons and Universal Auctions Group in one place.">
+<meta name="description" content="Search UK and US insolvency and liquidation auction lots in one place.">
 <title>Insolvency Auction Search - IAS</title><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/source-serif-4.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/inter.woff2">
 <meta property="og:title" content="IAS, Insolvency Auction Search">
-<meta property="og:description" content="UK insolvency and liquidation auction lots in one place.">
+<meta property="og:description" content="UK and US insolvency and liquidation auction lots in one place.">
 <meta property="og:image" content="https://ias-orpin.vercel.app/icon-512.png">
 <meta property="og:url" content="https://ias-orpin.vercel.app/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://ias-orpin.vercel.app/icon-512.png">
 
 <meta property="og:title" content="Insolvency Auction Search - IAS">
-<meta property="og:description" content="Search UK insolvency and liquidation auction lots from BidSpotter, John Pye, William George, BTG Eddisons and Universal Auctions Group in one place.">
+<meta property="og:description" content="Search UK and US insolvency and liquidation auction lots in one place.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Insolvency Auction Search - IAS">
@@ -474,7 +474,11 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const plain = s => String(s ?? "").replace(/\s+[–—]\s+/g, ", ").replace(/[–—]/g, "-");
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
-const money = n => "£" + Number(n).toLocaleString("en-GB", Number.isInteger(n) ? {} : {minimumFractionDigits:2, maximumFractionDigits:2});
+const money = (n, cur) => (cur === "USD" ? "$" : "£") + Number(n).toLocaleString(cur === "USD" ? "en-US" : "en-GB", Number.isInteger(n) ? {} : {minimumFractionDigits:2, maximumFractionDigits:2});
+const lotPrice = l => l.price_usd != null ? l.price_usd : l.price_gbp;
+const lotCur = l => l.currency || (l.price_usd != null ? "USD" : "GBP");
+const lotMoney = l => money(lotPrice(l), lotCur(l));
+const isUS = l => (l.country || "UK") === "US";
 const plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
 
 /* ---------- Time, always Europe/London ---------- */
@@ -535,7 +539,7 @@ const prepareLots = raw => raw.map(l => {
     end: l.ends ? Date.parse(l.ends) : null,
     opens: opens ? "Bidding opens " + opens[1] : "",
     plusVat: /^\+\s*VAT/i.test(l.title),
-    each: qty > 1 && l.price_gbp != null ? l.price_gbp / qty : null,
+    each: qty > 1 && lotPrice(l) != null ? lotPrice(l) / qty : null,
     laptop: l.category === "Laptops", mdmOk,
     mac: l.category === "Laptops" && /macbook/i.test(l.title),
     jobLot: /job lot|mixed|quantity|bulk|surplus stock|\blot\b|^\s*([2-9]|\d{2,})\s*x\s/i.test(l.title),
@@ -579,7 +583,7 @@ const store = {
 let saved = store.get("saved", {}), searches = store.get("searches", []);
 
 /* ---------- State and filtering ---------- */
-const blank = () => ({q:"", cats:[], sites:[], min:"", max:"", day:"", hideEnded:false, photos:false, mac:false, under100:false, mixed:false, topPicks:false});
+const blank = () => ({q:"", cats:[], sites:[], min:"", max:"", day:"", hideEnded:false, photos:false, mac:false, under100:false, mixed:false, topPicks:false, country:""});
 let S = blank(), sort = "closing", view = "lots", salesQuery = "";
 
 function bucket(l) {
@@ -592,7 +596,7 @@ function matches(l, f, skip) {
   if (f.q) { const words = f.q.toLowerCase().split(/\s+/).filter(Boolean); if (!words.every(w => l.hay.includes(w))) return false; }
   if (skip !== "cats" && f.cats.length && !f.cats.includes(l.category)) return false;
   if (skip !== "sites" && f.sites.length && !f.sites.includes(l.site)) return false;
-  const p = l.price_gbp;
+  const p = lotPrice(l);
   if (f.min !== "" && (p == null || p < +f.min)) return false;
   if (f.max !== "" && (p == null || p > +f.max)) return false;
   if (f.under100 && (p == null || p >= 100)) return false;
@@ -601,12 +605,13 @@ function matches(l, f, skip) {
   if (f.mac && !l.mac) return false;
   if (f.mixed && !l.jobLot) return false;
   if (f.topPicks && !l.topPick) return false;
+  if (f.country && (l.country || "UK") !== f.country) return false;
   if (skip !== "day" && f.day && bucket(l) !== f.day) return false;
   return true;
 }
 const count = (f, skip, pred) => lots.reduce((n, l) => n + (matches(l, f, skip) && (!pred || pred(l)) ? 1 : 0), 0);
 function sorted(list) {
-  const price = l => l.price_gbp;
+  const price = l => lotPrice(l);
   return list.sort((a, b) => {
     const e = ended(a) - ended(b); if (e) return e;
     if (sort !== "closing") {
@@ -636,9 +641,9 @@ function timeBlock(l) {
   const c = countdown(l.end - Date.now());
   return `<span class="cd ${c.cls}" data-ends="${l.end}">${IC.clock}<span>${c.text}</span></span><span>${when(l.end)}</span>`;
 }
-const priceBlock = l => l.price_gbp == null
+const priceBlock = l => lotPrice(l) == null
   ? `<span class="price none">No price yet</span><span class="ptype">see lot page</span>`
-  : `<span class="price">${money(l.price_gbp)}</span><span class="ptype">${esc(l.price_type || "")}</span>`;
+  : `<span class="price">${lotMoney(l)}</span><span class="ptype">${esc(l.price_type || "")}</span>`;
 const mdmText = l => l.mdmOk ? "Factory reset confirmed" : "MDM not stated" + (/power fault/i.test(l.mdm || "") ? ", power fault" : "");
 const pctFmt = n => String(Number(Number(n).toFixed(2)));
 const premiumLabel = l => l.premium_pct == null
@@ -649,12 +654,12 @@ const shareBtn = l => `<button class="share" type="button" data-share="${esc(l.i
 const saveBtn = l => `<button class="save" type="button" data-save="${esc(l.id)}" aria-pressed="${!!saved[l.id]}" aria-label="${saved[l.id] ? "Remove from saved" : "Save lot"}">${IC.heart}</button>`;
 
 function card(l) {
-  const was = saved[l.id] && saved[l.id].price != null && l.price_gbp != null && saved[l.id].price !== l.price_gbp ? `<span class="was">Was ${money(saved[l.id].price)} when saved</span>` : "";
+  const was = saved[l.id] && saved[l.id].price != null && lotPrice(l) != null && saved[l.id].price !== lotPrice(l) ? `<span class="was">Was ${money(saved[l.id].price, lotCur(l))} when saved</span>` : "";
   return `<article class="lot${ended(l) ? " ended" : ""}" data-open="${esc(l.id)}">
     <div class="ph">${photo(l)}</div>
     <div class="body">
       <h3><button type="button" data-open="${esc(l.id)}">${esc(l.title)}</button></h3>
-      <div class="figure">${priceBlock(l)}${premiumTag(l)}${l.each != null ? `<span class="each">About ${money(Math.round(l.each * 100) / 100)} each before fees</span>` : ""}${was}</div>
+      <div class="figure">${priceBlock(l)}${premiumTag(l)}${l.each != null ? `<span class="each">About ${money(Math.round(l.each * 100) / 100, lotCur(l))} each before fees</span>` : ""}${was}</div>
       <div class="when">${timeBlock(l)}</div>
       <div class="src"><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer" aria-label="Open this lot on ${esc(l.site)}">${esc(l.site)}${IC.out}</a>${l.plusVat ? '<b class="tag">plus VAT</b>' : ""}<span>${esc(l.loc || "Location on lot page")}</span></div>
     </div>
@@ -667,6 +672,8 @@ function card(l) {
 /* ---------- Lots view ---------- */
 const PRESETS = [["Under £50","","50"],["£50 to £250","50","250"],["£250 to £1,000","250","1000"],["Over £1,000","1000",""]];
 const CHIPS = [
+  ["uk", "UK", () => S.country === "UK", () => S.country = S.country === "UK" ? "" : "UK"],
+  ["us", "US", () => S.country === "US", () => S.country = S.country === "US" ? "" : "US"],
   ["mac", "MacBooks", () => S.mac, () => S.mac = !S.mac],
   ["laptops", "Laptops", () => S.cats.includes("Laptops"), () => toggle(S.cats, "Laptops")],
   ["under100", "Under £100", () => S.under100, () => S.under100 = !S.under100],
@@ -868,8 +875,8 @@ function openDetail(id) {
   const l = byId.get(id);
   if (!l) return;
   openId = id;
-  const bid = l.price_gbp ?? "";
-  const rows = [["Closes", l.end != null ? when(l.end) + " UK time" : l.opens || "Not listed"], ["Location", l.loc || "See lot page"], ["Category", l.category], ["Auctioneer", l.auctioneer], ["Sale", l.sale && plain(l.sale)], ["Buyer's premium", premiumLabel(l)]].filter(r => r[1]);
+  const bid = lotPrice(l) ?? ""; const sym = lotCur(l) === "USD" ? "$" : "£";
+  const rows = [["Closes", l.end != null ? when(l.end) + (isUS(l) ? " UK time, US sale" : " UK time") : l.opens || "Not listed"], ["Location", l.loc || "See lot page"], ["Category", l.category], ["Auctioneer", l.auctioneer], ["Sale", l.sale && plain(l.sale)], ["Buyer's premium", premiumLabel(l)]].filter(r => r[1]);
   $("detail").innerHTML = `
     <div class="d-head" aria-hidden="true"><span>${esc(l.title)}</span></div>
     <button type="button" class="d-close" data-act="close-detail" aria-label="Close" autofocus>${IC.x}</button>
@@ -878,7 +885,7 @@ function openDetail(id) {
       <div class="d-body">
         <h2 id="dTitle">${esc(l.title)}</h2>
         <div class="d-figure">
-          <div class="figure">${priceBlock(l)}${l.each != null ? `<span class="each">About ${money(Math.round(l.each * 100) / 100)} each before fees</span>` : ""}</div>
+          <div class="figure">${priceBlock(l)}${l.each != null ? `<span class="each">About ${money(Math.round(l.each * 100) / 100, lotCur(l))} each before fees</span>` : ""}</div>
           <div class="when">${l.end != null ? timeBlock(l) : `<span class="cd done">${esc(l.opens || "No closing time")}</span>`}</div>
         </div>
         ${l.topPick ? `<div class="d-pick"><strong>${IC.star}Top pick</strong>${l.pickReason ? `<p>${esc(plain(l.pickReason))}</p>` : ""}</div>` : ""}
@@ -887,11 +894,11 @@ function openDetail(id) {
         <div class="calc">
           <h3>What you would really pay</h3>
           <div class="in">
-            <label>Your bid<span class="money"><i>£</i><input id="cBid" type="number" min="0" inputmode="decimal" value="${bid}"></span></label>
+            <label>Your bid<span class="money"><i>${sym}</i><input id="cBid" type="number" min="0" inputmode="decimal" value="${bid}"></span></label>
             <label>Premium<span class="money"><input id="cPrem" type="number" min="0" max="100" inputmode="decimal" placeholder="—" aria-label="Buyer's premium percent${l.premium_pct == null ? ", not stated on listing" : ""}" value="${l.premium_pct == null ? "" : pctFmt(l.premium_pct)}"><i>%</i></span></label>
-            <label>Delivery<span class="money"><i>£</i><input id="cDel" type="number" min="0" inputmode="decimal" placeholder="0"></span></label>
+            <label>Delivery<span class="money"><i>${sym}</i><input id="cDel" type="number" min="0" inputmode="decimal" placeholder="0"></span></label>
           </div>
-          <label class="opt"><input type="checkbox" id="cVat" checked><span>${l.premium_vat === false ? "Add 20% VAT to bid (no VAT on premium)" : "Add 20% VAT to bid and premium"}</span></label>
+          <label class="opt"><input type="checkbox" id="cVat" ${isUS(l) ? "" : "checked"}><span>${isUS(l) ? "Add 20% tax estimate (US sales tax varies by state)" : l.premium_vat === false ? "Add 20% VAT to bid (no VAT on premium)" : "Add 20% VAT to bid and premium"}</span></label>
           <div class="total"><span>Estimated total</span><b id="cTotal"></b></div>
           <p class="hint" id="cNote"></p>
         </div>
@@ -917,7 +924,7 @@ function calc() {
   const l = byId.get(openId), bid = parseFloat($("cBid").value), premRaw = $("cPrem").value, prem = parseFloat(premRaw) || 0, del = parseFloat($("cDel").value) || 0;
   const vat = $("cVat").checked, vatOnPremium = vat && l.premium_vat !== false;
   const total = bid * (vat ? 1.2 : 1) + bid * prem / 100 * (vatOnPremium ? 1.2 : 1) + del;
-  $("cTotal").textContent = isNaN(bid) ? "Enter a bid" : money(Math.round(total * 100) / 100);
+  $("cTotal").textContent = isNaN(bid) ? "Enter a bid" : money(Math.round(total * 100) / 100, lotCur(l));
   const vatNote = vat ? (l.premium_vat === false ? " and 20% VAT on the bid" : " and 20% VAT on bid and premium") : "";
   $("cNote").textContent = premRaw === ""
     ? (l.premium_pct == null
@@ -957,8 +964,8 @@ async function shareLot(id) {
   if (!l) return;
   const url = safeUrl(l.url) === "#" ? location.origin + "/" : l.url;
   const bits = [l.site];
-  if (l.price_gbp != null) bits.push(money(l.price_gbp) + (l.price_type ? " " + plain(l.price_type) : ""));
-  if (l.end != null) bits.push("ends " + when(l.end) + " UK time");
+  if (lotPrice(l) != null) bits.push(lotMoney(l) + (l.price_type ? " " + plain(l.price_type) : ""));
+  if (l.end != null) bits.push("ends " + when(l.end) + (isUS(l) ? " UK time, US sale" : " UK time"));
   const text = plain(l.title) + "\n" + bits.join(", ");
   if (navigator.share) {
     try { await navigator.share({title: plain(l.title), text, url}); return; }
@@ -977,7 +984,7 @@ async function shareLot(id) {
 function toggleSave(id) {
   const l = byId.get(id);
   if (saved[id]) delete saved[id];
-  else if (l) saved[id] = {title:l.title, site:l.site, price:l.price_gbp, at:Date.now()};
+  else if (l) saved[id] = {title:l.title, site:l.site, price:lotPrice(l), at:Date.now()};
   store.set("saved", saved);
   document.querySelectorAll("[data-save]").forEach(b => { if (b.dataset.save === id) b.setAttribute("aria-pressed", !!saved[id]); });
   toast(saved[id] ? "Saved to your list" : "Removed from saved");
@@ -1070,7 +1077,7 @@ setInterval(() => {
 /* ---------- Start ---------- */
 function renderSnapshotMeta() {
   const sourceCount = new Set([...lots.map(l => l.site), ...Object.keys(NOTES)]).size;
-  $("heroSub").innerHTML = `<span>${plural(lots.length, "lot")} from ${sourceCount} UK insolvency auction sites.</span><span>Snapshot ${when(DATA.updated)} UK time.</span>`;
+  $("heroSub").innerHTML = `<span>${plural(lots.length, "lot")} from ${sourceCount} UK and US insolvency auction sites.</span><span>Snapshot ${when(DATA.updated)} UK time.</span>`;
 $("foot").innerHTML = `<p>Snapshot of ${plural(lots.length, "lot")} taken ${when(DATA.updated)} ${F.year.format(new Date(DATA.updated))}, UK time. Lots end and prices change after that, so treat the lot page as the truth.</p><p>Lot details, photos and prices belong to the auction sites linked from each lot.</p>`;
 }
 renderSnapshotMeta();

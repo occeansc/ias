@@ -485,7 +485,7 @@ const keyFmt = new Intl.DateTimeFormat("en-CA", {timeZone:TZ, year:"numeric", mo
 const dayKey = t => keyFmt.format(new Date(t));
 const addDays = (key, n) => new Date(Date.parse(key + "T12:00:00Z") + n * DAY).toISOString().slice(0, 10);
 const dateShort = t => `${F.wd.format(new Date(t))} ${F.dnum.format(new Date(t))} ${F.mon.format(new Date(t))}`;
-const when = t => `${dateShort(t)}, ${F.time.format(new Date(t))}`;
+const when = t => t ? `${dateShort(t)}, ${F.time.format(new Date(t))}` : "loading";
 const dayName = key => {
   const today = dayKey(Date.now());
   if (key === today) return "Today";

@@ -1,12 +1,18 @@
 {
+  "id": "/",
   "name": "Insolvency Auction Search - IAS",
   "short_name": "IAS",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "lang": "en-GB",
   "background_color": "#111a38",
   "theme_color": "#111a38",
-  "description": "Search UK insolvency and liquidation auction lots in one place.",
+  "description": "Search UK and US insolvency and liquidation auction lots in one place.",
+  "categories": [
+    "shopping",
+    "finance"
+  ],
   "icons": [
     {
       "src": "/logo.png",

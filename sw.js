@@ -1,7 +1,7 @@
 /* IAS service worker.
    Page and lots.json are network-first, never served stale while online. Cached copies exist only for offline.
    Bump VERSION when this file's behaviour changes; old caches are deleted on activate. */
-const VERSION = 'ias-v7';
+const VERSION = 'ias-v8';
 const SHELL = ['/', '/manifest.webmanifest', '/logo.png', '/icon-512.png', '/fonts/source-serif-4.woff2', '/fonts/inter.woff2'];
 const NET_TIMEOUT = 4000;
 

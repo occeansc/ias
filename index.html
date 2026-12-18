@@ -695,7 +695,7 @@ function tidyTitle(raw) {
   }
   return t || "Untitled lot";
 }
-const KIND = {"current bid": "Current bid", "opening bid": "Opening bid", "live auction, start shown": "Starting bid", "buy now": "Buy now", "offers invited": "Offers invited", "not shown": ""};
+const KIND = {"current bid": "Current bid", "current_bid": "Current bid", "opening_bid": "Opening bid", "opening bid": "Opening bid", "live auction, start shown": "Starting bid", "buy now": "Buy now", "offers invited": "Offers invited", "not shown": ""};
 const JOB = /job lot|mixed|assorted|various|bulk|pallet|trade lot|\bquantity\b|surplus stock|\blot of \d|^\s*([2-9]|\d{2,})\s*x\s|\b\d{2,}\s*x\s/i;
 const MDM_OK = /factory reset|cleared as stated|mdm free|sealed|guaranteed against/i, MDM_BAD = /not stated|icloud locked|locked,/i;
 const hid = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33) ^ s.charCodeAt(i); return (h >>> 0).toString(36); };

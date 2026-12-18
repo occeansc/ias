@@ -5,7 +5,7 @@ Repo: github.com/occeansc/ias (public). Vercel Hobby, static, no build step, no 
 UK and US insolvency/liquidation auction lots, light commonly sought items only: phones, laptops, gadgets, small cars. No machinery or heavy plant.
 
 ## How it works
-- index.html is the whole app (about 100KB, 29KB gzipped): markup, CSS and JS in one file. Source Serif 4 headings, Inter body, self-hosted woff2 in fonts/. Light and dark follow the device.
+- index.html is the whole app (about 110KB, 31KB gzipped): markup, CSS and JS in one file. Source Serif 4 headings, Inter body, self-hosted woff2 in fonts/. Light and dark follow the device.
 - lots.json is the dataset, refreshed four times daily (UK time) by an external agent that pushes ONLY lots.json. The page fetches /lots.json fresh (cache no-store) on load, on refocus and every five minutes while open. Lots are never embedded in index.html, so refreshes need no page edits.
 - sw.js is network-first for the page and for lots.json (4s timeout for the page, then cache). Cached copies are only used offline, and the page then shows an "offline" notice. Fonts, icons and splash files are served from cache and refreshed in the background. A new deploy reaches installed users on their next open; an open app reloads itself the next time it comes to the foreground. Bump VERSION in sw.js only if the worker itself changes.
 - Installable PWA: manifest.webmanifest, gavel icon, splash screens in splash/. The install banner shows on phones only, waits a few seconds, remembers a dismissal for 14 days, and on iPhone tells the user to tap Share, then Add to Home Screen.
@@ -24,6 +24,15 @@ UK and US insolvency/liquidation auction lots, light commonly sought items only:
 
 ## Features
 Search (tap focuses at once; "/" on desktop), quick chips with live counts (UK, US, MacBooks, Laptops, Vehicles, Phones, Gadgets, Under £100, Mixed job lots, Closing today, Top picks), full filters (closes, category, source, price, photos, closed lots), sort by closing soonest or price, saved lots (heart), share (native sheet, copy-link fallback), add to calendar, deep links (#lot-xxxx) with working Back and Esc, John Pye whole-sale list under Sources.
+
+## Feel and gestures (phone)
+- The search and chip bar tucks away while scrolling down and returns on the slightest scroll up. It stays put while the search is focused.
+- Detail and filter sheets close with a swipe down (from the top of the sheet), as well as the close button, Back and Esc.
+- In the detail sheet, the pill at top left steps to the previous or next lot in the current results (arrow keys on desktop). Back still closes the sheet.
+- "Highest bid for an all-in budget of" works backwards from a total to the bid, using the same premium, VAT and delivery as the cost calculator.
+- The refresh icon beside "Updated" fetches lots.json on demand, for the installed app which has no pull-to-refresh.
+- Sources with no open lots are tucked under "Also watched" instead of listed with zeros.
+- Lot images may be hosted in /images (paths starting /images/ are accepted) or hotlinked.
 
 ## Things to know
 - Filters persist for the browser session. Saved lots persist on the device (localStorage key ias.saved, keyed by lot URL).

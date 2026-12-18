@@ -631,7 +631,7 @@ dialog.detail.swap .d-main,dialog.detail.swap .d-media{animation:swapIn .32s var
   </div>
 </main>
 
-<footer><div class="wrap"><p>Lot details come from the auction sites and change as bidding continues. The lot page is the record. Buyer's premium, VAT and delivery are charged on top of the bid.</p><p style="opacity:.55;font-size:11px;margin-top:8px">Version 1.1.0</p></div></footer>
+<footer><div class="wrap"><p>Lot details come from the auction sites and change as bidding continues. The lot page is the record. Buyer's premium, VAT and delivery are charged on top of the bid.</p><p style="opacity:.55;font-size:11px;margin-top:8px">Version 1.1.1</p></div></footer>
 
 <div class="scrim" id="scrim" data-act="close-filters" hidden></div>
 <dialog class="detail" id="detail" aria-labelledby="dTitle"></dialog>
@@ -1420,6 +1420,8 @@ function sheetDrag(el, scroller, close) {
   };
   el.addEventListener("touchend", end); el.addEventListener("touchcancel", end);
 }
+/* swipe left right for next previous lot */
+(()=>{let sx=0,sy=0,on=false;const el=$("detail");el.addEventListener("touchstart",e=>{if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;on=true},{passive:true});el.addEventListener("touchend",e=>{if(!on)return;on=false;const x=e.changedTouches[0].clientX,y=e.changedTouches[0].clientY,dx=x-sx,dy=y-sy;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6)stepDetail(dx<0?1:-1)},{passive:true})})();
 sheetDrag($("detail"), () => $("detail").querySelector(".d-scroll"), () => closeDetail());
 sheetDrag($("filters"), () => $("filters").querySelector(".f-scroll"), () => closeFilters());
 new ResizeObserver(() => document.documentElement.style.setProperty("--tb", $("toolbar").offsetHeight + "px")).observe($("toolbar"));

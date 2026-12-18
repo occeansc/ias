@@ -78,7 +78,7 @@
    "price_type": "current_bid",
    "ends": "2026-12-18T10:34:00Z",
    "url": "https://www.bpiauctions.com/auctions/#/lots/7d51fbe3-13ab-4df2-b4a2-a9ffd98ea002?withImages=false&page=1&limit=90&auction_type=all&auction_uuid=abafc812-dd11-486a-aa17-a57969dfb216",
-   "image": null,
+   "image": "/images/bpi-7d51fbe3.webp",
    "premium_pct": 25,
    "premium_vat": true,
    "premium_note": "25% buyer's premium, VAT 20% applies",

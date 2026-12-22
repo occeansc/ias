@@ -266,6 +266,19 @@ legend + *{clear:both}
 .px b{font:600 22px/1.15 var(--serif);letter-spacing:-.01em;font-variant-numeric:lining-nums tabular-nums}
 .px b.none{font-size:16px;font-weight:500;color:var(--muted)}
 .px span{color:var(--muted);font-size:12.5px}
+.grp{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:4px;padding:6px 10px 6px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 12.5px var(--sans)}
+.grp .i{width:15px;height:15px}
+.grp .i:last-child{width:13px;height:13px;color:var(--muted)}
+.dgrp{padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+.dgrp h3{font:600 17px var(--serif)}
+.dgrp p{font-size:13.5px;color:var(--muted);margin:2px 0 8px}
+.dgrp li+li{border-top:1px solid var(--line)}
+.dgrp li>button,.dgrp li>.cur{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0;text-align:left;font-size:14.5px}
+.dgrp .gl{flex:1;font-weight:600}
+.dgrp .gp{font-variant-numeric:tabular-nums}
+.dgrp li>button .i{width:15px;height:15px;color:var(--muted)}
+.dgrp .cur em{font:600 12px var(--sans);font-style:normal;color:var(--muted)}
+.dgrp li>button:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:8px}
 .fee{font-size:12.5px;color:var(--muted)}
 .fee.ns{opacity:.85}
 .cl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:4px;font-size:12.5px;color:var(--muted)}
@@ -518,6 +531,7 @@ dialog.detail.swap .d-main,dialog.detail.swap .d-media{animation:swapIn .32s var
 <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4 3 19.500h18Z"/><path d="M12 10v4.500M12 17.200v.1"/></symbol>
 <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.500 2.600 5.300 5.800.800-4.200 4.100 1 5.800-5.200-2.700-5.200 2.700 1-5.800-4.200-4.100 5.800-.800Z"/></symbol>
 <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+<symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 4 8 4-8 4-8-4Z"/><path d="m4 12 8 4 8-4M4 16l8 4 8-4"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
 <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
 <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
@@ -631,7 +645,7 @@ dialog.detail.swap .d-main,dialog.detail.swap .d-media{animation:swapIn .32s var
   </div>
 </main>
 
-<footer><div class="wrap"><p>Lot details come from the auction sites and change as bidding continues. The lot page is the record. Buyer's premium, VAT and delivery are charged on top of the bid.</p><p style="opacity:.55;font-size:11px;margin-top:8px">Version 1.1.4</p></div></footer>
+<footer><div class="wrap"><p>Lot details come from the auction sites and change as bidding continues. The lot page is the record. Buyer's premium, VAT and delivery are charged on top of the bid.</p><p style="opacity:.55;font-size:11px;margin-top:8px">Version 1.1.5</p></div></footer>
 
 <div class="scrim" id="scrim" data-act="close-filters" hidden></div>
 <dialog class="detail" id="detail" aria-labelledby="dTitle"></dialog>
@@ -790,6 +804,56 @@ function prepare(raw) {
   return out;
 }
 
+/* ---------- Repeat lots: same seller, same closing time, same item ---------- */
+const gnorm = t => t.toLowerCase().replace(/\(?\blot\s*\d+\)?/g, " ").replace(/#\s*\d+/g, " ").replace(/[^a-z0-9 ]+/g, " ").replace(/\b(professional|the)\b/g, " ").replace(/\s+/g, " ").trim();
+function groupLots(all) {
+  const m = new Map();
+  for (const l of all) {
+    l.g = null;
+    const t = gnorm(l.title);
+    if (l.end == null || t.length < 4) continue;
+    const who = l.auctioneer.split(" ")[0] === l.site.split(" ")[0] ? "" : l.auctioneer;
+    const k = [l.site, who, l.end, l.cur, l.pct, l.pvat, t].join("|");
+    if (!m.has(k)) m.set(k, []);
+    m.get(k).push(l);
+  }
+  for (const a of m.values()) if (a.length > 1) { const g = {all: a.slice().sort(byPrice)}; for (const l of a) l.g = g; }
+}
+const byPrice = (a, b) => (b.top - a.top) || ((a.gbp ?? Infinity) - (b.gbp ?? Infinity)) || (lotNo(a) - lotNo(b));
+const lotNo = l => +(/\blot\s*(\d+)/i.exec(l.title) || [])[1] || 0;
+const baseTitle = l => l.title.replace(/\s*[-(]?\s*\blot\s*\d+\)?\s*$/i, "").trim() || l.title;
+const sameRow = (a, b) => a.id === b.id || (!!a.g && a.g === b.g);
+let sibs = new Map();
+function collapse(sorted) {
+  const by = new Map(), out = [];
+  sibs = new Map();
+  for (const l of sorted) if (l.g) { if (!by.has(l.g)) by.set(l.g, []); by.get(l.g).push(l); }
+  for (const l of sorted) {
+    const ms = l.g ? by.get(l.g) : undefined;
+    if (ms === null) continue;
+    if (!ms || ms.length < 2) { out.push(l); continue; }
+    const rep = ms.slice().sort(byPrice)[0];
+    sibs.set(rep.id, ms.slice().sort(byPrice));
+    out.push(rep);
+    by.set(l.g, null);
+  }
+  return out;
+}
+function groupPrice(ms) {
+  const p = ms.filter(m => m.price != null).map(m => m.price), r = ms[0];
+  const tail = `${r.kind ? esc(r.kind) + ", " : ""}${ms.length} lots`;
+  if (!p.length) return `<b class="none">Price on lot pages</b><span>${ms.length} lots</span>`;
+  const lo = Math.min(...p), hi = Math.max(...p);
+  return `<b>${lo === hi ? money(lo, r.cur) : money(lo, r.cur) + " to " + money(hi, r.cur)}</b><span>${tail}</span>`;
+}
+function grpHTML(l) {
+  const ms = l.g.all;
+  return `<div class="dgrp"><h3>${ms.length} similar lots</h3><p>Same seller and closing time. Prices are for each lot.</p><ul>${ms.map(m => {
+    const lab = `<span class="gl">${lotNo(m) ? "Lot " + lotNo(m) : "Main listing"}</span><span class="gp">${m.price != null ? money(m.price, m.cur) : "No price"}</span>`;
+    return m.id === l.id ? `<li><span class="cur" aria-current="true">${lab}<em>Viewing</em></span></li>` : `<li><button type="button" data-sib="${m.id}">${lab}${IC("right")}</button></li>`;
+  }).join("")}</ul></div>`;
+}
+
 /* ---------- App state ---------- */
 let DATA = null, lots = [], byId = new Map(), SALES = [], NOTES = new Map();
 let saved = store.get("saved", {});
@@ -924,16 +988,18 @@ const mdmShort = l => l.mdmOk ? "Cleared per listing" : /not stated/i.test(l.mdm
 const mdmChip = l => l.mdm ? `<span class="mdm ${l.mdmOk ? "ok" : "warn"}">${IC(l.mdmOk ? "shield" : "warn")}<span>${esc(mdmShort(l))}</span></span>` : "";
 
 function card(l, i) {
-  return `<article class="card${ended(l) ? " ended" : ""}${l.top ? " top" : ""}">
+  const g = sibs.get(l.id);
+  return `<article class="card${ended(l) ? " ended" : ""}${l.top ? " top" : ""}${g ? " grouped" : ""}">
   <div class="ph">${photo(l, false, i < 3)}${l.top ? `<span class="badge">${IC("star", "fill")}Top pick</span>` : ""}</div>
   <div class="cb">
     <div class="meta"><div class="s"><span class="site">${esc(l.site)}</span></div>${l.country === "US" ? '<span class="tag-us">US</span>' : ""}${acts(l)}</div>
-    <h3><button type="button" data-open="${l.id}">${esc(l.title)}</button></h3>
-    <div class="px">${priceHTML(l)}</div>
+    <h3><button type="button" data-open="${l.id}">${esc(g ? baseTitle(l) : l.title)}</button></h3>
+    <div class="px">${g ? groupPrice(g) : priceHTML(l)}</div>
     <div class="fee${l.pct == null ? " ns" : ""}">${feeText(l)}</div>
     <div class="cl">${closeHTML(l)}${l.loc ? `<span class="loc">${esc(l.loc)}</span>` : ""}</div>
     ${l.top && l.reason ? `<p class="reason">${esc(l.reason)}</p>` : ""}
     ${mdmChip(l)}
+    ${g ? `<button type="button" class="grp" data-open="${l.id}">${IC("stack")}<span>See all ${g.length} lots</span>${IC("right")}</button>` : ""}
   </div></article>`;
 }
 function pickCard(l, i) {
@@ -942,8 +1008,8 @@ function pickCard(l, i) {
   <div class="pc-b">
     <div class="pc-k"><span>${IC("star", "fill")}Top pick</span>${acts(l)}</div>
     <p class="pc-r">${esc(l.reason || l.title)}</p>
-    <h3 class="pc-t"><button type="button" data-open="${l.id}">${esc(l.title)}</button></h3>
-    <div class="px">${priceHTML(l)}</div>
+    <h3 class="pc-t"><button type="button" data-open="${l.id}">${esc(l.g ? baseTitle(l) : l.title)}</button></h3>
+    <div class="px">${l.g ? groupPrice(l.g.all) : priceHTML(l)}</div>
     <div class="fee">${feeText(l)}</div>
     <div class="cl">${closeHTML(l)}</div>
   </div></article>`;
@@ -991,13 +1057,15 @@ function renderFilters() {
   $("pHint").textContent = priced ? "Lots with no listed price are left out." + (lots.some(l => l.cur === "USD") ? " US lots are compared at about $1 = \u00a30.75." : "") : "";
 }
 function renderPicks() {
-  const picks = lots.filter(l => l.top && !ended(l)).sort((a, b) => (a.end ?? Infinity) - (b.end ?? Infinity));
+  const seenG = new Set();
+  const picks = lots.filter(l => l.top && !ended(l)).sort((a, b) => (a.end ?? Infinity) - (b.end ?? Infinity)).filter(l => !l.g || (!seenG.has(l.g) && seenG.add(l.g)));
   const show = picks.length && !activeList(S).length;
   $("picks").hidden = !show;
   if (!show) { $("rail").innerHTML = ""; return; }
   $("rail").innerHTML = picks.map(pickCard).join("");
   settle($("rail")); railState();
 }
+function railOn() { return lots.some(l => l.top && !ended(l)) && !activeList(S).length; }
 function railState() {
   const r = $("rail");
   $("pPrev").disabled = r.scrollLeft < 4;
@@ -1005,16 +1073,19 @@ function railState() {
 }
 function renderLots(reset = true) {
   if (reset) shown = PAGE;
-  list = sortLots(lots.filter(l => matches(l, S)));
+  const matched = sortLots(lots.filter(l => matches(l, S)));
   const act = activeList(S), live = lots.filter(l => !ended(l)).length;
+  const rail = railOn(), col = sortLots(collapse(matched));
+  list = rail ? col.filter(l => !l.top && !(l.g && l.g.all.some(m => m.top))) : col;
+  const lotN = list.reduce((n, l) => n + (sibs.get(l.id) ? sibs.get(l.id).length : 1), 0), merged = list.some(l => sibs.has(l.id));
   $("grid").setAttribute("aria-busy", "false");
-  $("count").textContent = !loaded ? "" : list.length === (S.ended ? lots.length : live) ? plural(list.length, "lot") : `${list.length} of ${live} lots`;
+  $("count").textContent = !loaded ? "" : (rail ? plural(lotN, "more lot") : lotN === (S.ended ? lots.length : live) ? plural(lotN, "lot") : `${lotN} of ${live} lots`) + (merged ? ", repeats grouped" : "");
   $("clearAll").hidden = !act.length;
   document.querySelector(".rh").hidden = loaded && !lots.length;
   $("sources").hidden = loaded && !lots.length && !NOTES.size;
   const nf = act.filter(a => a.kind === "pill").length;
   $("fN").hidden = !nf; $("fN").textContent = nf;
-  $("showN").textContent = "Show " + plural(list.length, "lot");
+  $("showN").textContent = "Show " + plural(matched.length, "lot");
   $("clearQ").hidden = !S.q;
   $("pills").innerHTML = act.map((a, i) => a.kind === "pill" ? `<button type="button" class="pill" data-remove="${i}" aria-label="Remove filter ${esc(a.label)}">${esc(a.label)}${IC("x")}</button>` : "").join("");
   $("grid").innerHTML = list.slice(0, shown).map(card).join("");
@@ -1024,7 +1095,7 @@ function renderLots(reset = true) {
 }
 function renderEmpty(act) {
   const el = $("empty");
-  if (list.length) { el.innerHTML = ""; return; }
+  if (list.length || (loaded && railOn())) { el.innerHTML = ""; return; }
   if (failed && !loaded) {
     el.innerHTML = `<div class="empty"><div class="em-i">${IC("warn")}</div><h3>Lots did not load</h3><p>Check your connection and try again.</p><div class="opts"><button class="btn primary" type="button" data-act="retry">Try again</button></div></div>`;
     return;
@@ -1140,7 +1211,7 @@ function detailHTML(l) {
   const facts = [["Location", l.loc || "On lot page"], ["Category", l.category], ["Auctioneer", l.auctioneer && l.auctioneer !== l.site ? l.auctioneer : ""],
     ["Sale", l.sale], ["Premium terms", l.pnote]].filter(r => r[1]);
   const [t, c] = l.end != null ? countdown(l.end - now()) : ["", ""];
-  const at = list.findIndex(x => x.id === l.id);
+  const at = list.findIndex(x => sameRow(x, l));
   const nav = at >= 0 && list.length > 1 ? `<div class="d-nav" role="group" aria-label="Browse lots"><button type="button" data-step="-1" aria-label="Previous lot"${at === 0 ? " disabled" : ""}>${IC("left")}</button><span aria-live="polite">${at + 1} / ${list.length}</span><button type="button" data-step="1" aria-label="Next lot"${at === list.length - 1 ? " disabled" : ""}>${IC("right")}</button></div>` : "";
   return `<div class="grip" aria-hidden="true"></div>
   ${nav}<button type="button" class="d-x" data-act="close-detail" aria-label="Close">${IC("x")}</button>
@@ -1152,6 +1223,7 @@ function detailHTML(l) {
       <div class="d-price">${priceLine}</div>
       <p class="d-fee">${feeLine}${l.each != null ? `. About ${money(Math.round(l.each * 100) / 100, l.cur)} each before fees` : ""}</p>
       ${l.end != null ? `<div class="d-when"><span class="cd${c ? " " + c : ""}" data-ends="${l.end}">${IC("clock")}<span>${t}</span></span><div class="at">${esc(fmtAt(l.end, l.tz, l.tzUs))}<small>${l.tzUs ? esc(fmtAt(l.end, "Europe/London", false)) + " UK time" : "UK time"}</small></div>${!ended(l) ? `<button type="button" class="cal" data-act="ics">${IC("cal")}Add to calendar</button>` : ""}</div>` : (l.opens ? `<div class="d-when"><span class="cd done">${IC("clock")}<span>${esc(l.opens)}</span></span></div>` : "")}
+      ${l.g ? grpHTML(l) : ""}
       ${l.top && l.reason ? `<div class="dpick"><strong>${IC("star", "fill")}Top pick</strong><p>${esc(l.reason)}</p></div>` : ""}
       ${l.mdm ? `<div class="dmdm ${l.mdmOk ? "ok" : "warn"}"><strong>${IC(l.mdmOk ? "shield" : "warn")}${l.mdmOk ? "Cleared per listing" : /not stated/i.test(l.mdm) ? "MDM status not stated" : "Check before bidding"}</strong><p>${esc(l.mdm)}. Confirm on the lot page before you bid.</p></div>` : ""}
       <div class="calc">
@@ -1234,7 +1306,7 @@ function openDetail(id, push = true, swap = false) {
   else pushed = !!(history.state && history.state.pushed);
 }
 function stepDetail(dir) {
-  const i = list.findIndex(l => l.id === openId), j = i + dir;
+  const cur = byId.get(openId), i = cur ? list.findIndex(l => sameRow(l, cur)) : -1, j = i + dir;
   if (i < 0 || j < 0 || j >= list.length) return;
   openDetail(list[j].id, false, true);
 }
@@ -1312,7 +1384,7 @@ function appendMore() {
 }
 document.addEventListener("click", e => {
   if (e.target === $("detail")) return closeDetail();
-  const t = e.target.closest("[data-step],[data-open],[data-share],[data-save],[data-chip],[data-act],[data-site],[data-preset],[data-close],[data-remove],[data-vat],a[href^='#'],a.brand");
+  const t = e.target.closest("[data-step],[data-sib],[data-open],[data-share],[data-save],[data-chip],[data-act],[data-site],[data-preset],[data-close],[data-remove],[data-vat],a[href^='#'],a.brand");
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A" && t.classList.contains("skip")) return;
@@ -1320,6 +1392,7 @@ document.addEventListener("click", e => {
   if (d.step != null) return stepDetail(+d.step);
   if (d.share != null) return shareLot(d.share);
   if (d.save != null) return toggleSave(d.save);
+  if (d.sib != null) return openDetail(d.sib, false, true);
   if (d.open != null) return openDetail(d.open);
   if (d.act) return ACTS[d.act]?.();
   if (d.chip) { const c = CHIPS.find(c => c[0] === d.chip); c[3](S, !c[2](S)); update(); return scrollToResults(); }
@@ -1454,7 +1527,7 @@ window.addEventListener("offline", () => { offline = true; renderNotice(); });
 
 /* ---------- Data ---------- */
 function apply(d) {
-  DATA = d; lots = prepare(d.lots); byId = new Map(lots.map(l => [l.id, l]));
+  DATA = d; lots = prepare(d.lots); groupLots(lots); byId = new Map(lots.map(l => [l.id, l]));
   SALES = Array.isArray(d.john_pye_auctions) ? d.john_pye_auctions.filter(a => a && typeof a === "object") : [];
   NOTES = normNotes(d.site_notes);
   const first = !loaded;

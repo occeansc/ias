@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:37:18.731044+00:00",
+ "updated": "2026-12-25T20:32:13.424130+00:00",
  "lots": [
   {
    "title": "Lot of 10 Assorted Office and Guest Chairs",
@@ -32,7 +32,7 @@
    "country": "US",
    "currency": "USD",
    "price_gbp": null,
-   "price_usd": 3300,
+   "price_usd": 2025,
    "price_type": "current_bid",
    "ends": "2026-12-26T23:00:00Z",
    "url": "https://www.govdeals.com/en/asset/317/29786",
@@ -126,7 +126,7 @@
    "currency": "GBP",
    "premium_pct": 24,
    "premium_note": "24% ex VAT",
-   "pickReason": "iPhone 12 mini 64GB unlocked at £28 opening, closing 27 Dec."
+   "pickReason": "iPhone 12 mini 64GB unlocked at \u00a328 opening, closing 27 Dec."
   },
   {
    "auctioneer": "Castlers Auctions",
@@ -174,7 +174,7 @@
    "title": "Apple iPad Pro 12.9-inch 2nd Generation (2017) 64GB Wi-Fi",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Gadgets",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -237,7 +237,7 @@
    "title": "Apple iPhone 12 mini 64GB White Unlocked",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Phones",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -279,7 +279,7 @@
    "title": "Apple iPhone 11 Pro 256GB Silver",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Phones",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -300,7 +300,7 @@
    "title": "Apple iPad Pro 12.9-inch (2015) 128GB Silver",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Gadgets",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -363,7 +363,7 @@
    "title": "Apple iPad Air 3 (2019) 64GB Silver Wi-Fi",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Gadgets",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -405,7 +405,7 @@
    "title": "Apple iPhone 12 mini 64GB Black Unlocked",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Phones",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -426,7 +426,7 @@
    "title": "Apple iPhone 13 mini 128GB Black Unlocked",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Phones",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -468,7 +468,7 @@
    "title": "Apple iPad 8th Generation (2020) 128GB Wi-Fi Space Grey",
    "site": "i-bidder",
    "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pokémon, Wagner & Bosch",
+   "sale": "Major Retailer Returns: Apple, Samsung, Redmi, HP, Brother, LEGO, Pok\u00e9mon, Wagner & Bosch",
    "category": "Gadgets",
    "location": "Colchester, Essex",
    "country": "UK",
@@ -816,7 +816,7 @@
    "price_usd": null,
    "sale": "Gaming Goods: Corsair, AMD, Synology, Gigabyte, Steam Decks and more",
    "site": "BidSpotter",
-   "title": "SYNOLOGY Diskstation DS725+ RRP £899, up to 140 TB raw storage with expansion unit",
+   "title": "SYNOLOGY Diskstation DS725+ RRP \u00a3899, up to 140 TB raw storage with expansion unit",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20215/lot-bf4564f1-ebb4-4d16-95ec-b520010c8f2e",
    "topPick": false
   },
@@ -857,7 +857,7 @@
    "price_usd": null,
    "sale": "Gaming Goods: Corsair, AMD, Synology, Gigabyte, Steam Decks and more",
    "site": "BidSpotter",
-   "title": "Anker Prime Docking Station RRP £299, 14-in-1 Triple Display, DisplayLink",
+   "title": "Anker Prime Docking Station RRP \u00a3299, 14-in-1 Triple Display, DisplayLink",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20215/lot-882f6f85-d42d-48b3-9d26-b520010c8f30",
    "topPick": false
   },
@@ -888,7 +888,7 @@
    "premium_vat": true,
    "price_gbp": 45,
    "price_usd": null,
-   "title": "Anker Prime TB5 Docking Station 14-in-1 RRP £399",
+   "title": "Anker Prime TB5 Docking Station 14-in-1 RRP \u00a3399",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods",
@@ -925,7 +925,7 @@
    "topPick": false
   },
   {
-   "title": "Synology DS423 4 Bay Desktop NAS RRP £349",
+   "title": "Synology DS423 4 Bay Desktop NAS RRP \u00a3349",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods - Corsair, AMD Ryzens, SYNOLOGY Diskstations, Gigabyte Motherboards, Pc Case Fans, Air CPU Coolers, Hard Drives, Steam Decks & MORE",
@@ -944,7 +944,7 @@
    "premium_note": "26% ex. VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Synology DS423 4-bay NAS at £15 current, RRP £349 stated, closing 27 Dec."
+   "pickReason": "Synology DS423 4-bay NAS at \u00a315 current, RRP \u00a3349 stated, closing 27 Dec."
   },
   {
    "topPick": false,
@@ -952,7 +952,7 @@
    "premium_vat": true,
    "price_gbp": 5,
    "price_usd": null,
-   "title": "APPLE Magic Wireless Keyboard - White & Silver RRP £149",
+   "title": "APPLE Magic Wireless Keyboard - White & Silver RRP \u00a3149",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods",
@@ -968,7 +968,7 @@
    "premium_note": "26% commission plus VAT; VAT on hammer 20%"
   },
   {
-   "title": "AMD Ryzen 5 3600 Processor RRP £129 (6 Cores/12 Threads, AM4 Socket)",
+   "title": "AMD Ryzen 5 3600 Processor RRP \u00a3129 (6 Cores/12 Threads, AM4 Socket)",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods",
@@ -997,7 +997,7 @@
    "location": "Dronfield",
    "country": "UK",
    "currency": "GBP",
-   "price_gbp": 85,
+   "price_gbp": 110,
    "price_usd": null,
    "price_type": "current_bid",
    "ends": "2026-12-27T20:04:00Z",
@@ -1031,7 +1031,7 @@
    "premium_note": "26% commission plus VAT; VAT on hammer 20%"
   },
   {
-   "title": "Sapphire Pure AMD Radeon RX 9060 XT Gaming OC 16GB RRP £725",
+   "title": "Sapphire Pure AMD Radeon RX 9060 XT Gaming OC 16GB RRP \u00a3725",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods - Corsair, AMD Ryzens, SYNOLOGY Diskstations, Gigabyte Motherboards, Pc Case Fans, Air CPU Coolers, Hard Drives, Steam Decks & MORE",
@@ -1050,7 +1050,7 @@
    "premium_note": "26% ex. VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Sapphire RX 9060 XT 16GB at £160 current, RRP £725 stated, closing 27 Dec."
+   "pickReason": "Sapphire RX 9060 XT 16GB at \u00a3160 current, RRP \u00a3725 stated, closing 27 Dec."
   },
   {
    "topPick": false,
@@ -1282,7 +1282,7 @@
    "topPick": false
   },
   {
-   "title": "M3-A Motorcycle Diagnostic Code Reader, RRP £89.00",
+   "title": "M3-A Motorcycle Diagnostic Code Reader, RRP \u00a389.00",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock, No VAT on Hammer",
@@ -1303,7 +1303,7 @@
    "topPick": false
   },
   {
-   "title": "10 x 10W USB Charger, RRP £119.90",
+   "title": "10 x 10W USB Charger, RRP \u00a3119.90",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock, No VAT on Hammer",
@@ -1408,7 +1408,7 @@
    "topPick": false
   },
   {
-   "title": "10 x Minthouz Wireless Charger Compatible with iPhone RRP £299.90",
+   "title": "10 x Minthouz Wireless Charger Compatible with iPhone RRP \u00a3299.90",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock | No VAT on Hammer",
@@ -1429,7 +1429,7 @@
    "topPick": false
   },
   {
-   "title": "Minthouz Wireless Charger for iPhone, RRP £29.99",
+   "title": "Minthouz Wireless Charger for iPhone, RRP \u00a329.99",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock, No VAT on Hammer",
@@ -1471,7 +1471,7 @@
    "topPick": false
   },
   {
-   "title": "OBD2 Scanner Universal Car Engine Fault Code Reader, RRP £29.56",
+   "title": "OBD2 Scanner Universal Car Engine Fault Code Reader, RRP \u00a329.56",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock, No VAT on Hammer",
@@ -1492,7 +1492,7 @@
    "topPick": false
   },
   {
-   "title": "Men's Square Vintage Roman Numeral Analog Watch (Brown), RRP £29.99",
+   "title": "Men's Square Vintage Roman Numeral Analog Watch (Brown), RRP \u00a329.99",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock, No VAT on Hammer",
@@ -1749,7 +1749,7 @@
    "premium_vat": true,
    "price_gbp": 180,
    "price_usd": null,
-   "title": "80 x Tucano Loop Small Slim Bag For Laptop 14in & MacBook Air/Pro 13in RRP £1600",
+   "title": "80 x Tucano Loop Small Slim Bag For Laptop 14in & MacBook Air/Pro 13in RRP \u00a31600",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Brand New Retail Surplus & Liquidated Stock",
@@ -1828,7 +1828,7 @@
    "topPick": false
   },
   {
-   "title": "Temple Road Reynolds 853 Steel Frameset, Small 52cm, RRP £1,295",
+   "title": "Temple Road Reynolds 853 Steel Frameset, Small 52cm, RRP \u00a31,295",
    "site": "BTG Eddisons",
    "auctioneer": "BTG Eddisons",
    "sale": "Final Sale of Temple Cycles Stock",
@@ -4045,8 +4045,7 @@
    "premium_vat": true,
    "premium_note": "15% premium plus VAT; VAT also on bid price",
    "mdm": null,
-   "topPick": true,
-   "pickReason": "Festool TSC55 plunge saw at £25 current, closing 14 Jan."
+   "topPick": false
   },
   {
    "title": "DeWalt DC890 54V Brushless Reciprocating Saw (lot 72)",
@@ -4242,7 +4241,7 @@
    "price_usd": null,
    "mdm": null,
    "topPick": false,
-   "title": "LASER Rear Axle Beam Bush Kit - Vauxhall/Opel - RRP £333.24",
+   "title": "LASER Rear Axle Beam Bush Kit - Vauxhall/Opel - RRP \u00a3333.24",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "An Important Liquidation of High-End Premium Brand New Automotive Tools by Laser, Draper & Sealey",
@@ -4259,7 +4258,7 @@
    "premium_note": "20% ex VAT"
   },
   {
-   "title": "LASER WHEEL NUT LOCK SET, 23PC – VOLKSWAGEN/AUDI GROUP - RRP £125.00",
+   "title": "LASER WHEEL NUT LOCK SET, 23PC \u2013 VOLKSWAGEN/AUDI GROUP - RRP \u00a3125.00",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "An Important Liquidation of High-End Premium Brand New Automotive Tools By Laser, Draper & Sealey",
@@ -4280,7 +4279,7 @@
    "topPick": false
   },
   {
-   "title": "Laser Engine Timing Tool Set for GM Ecotec 2.2/2.5L Engines, RRP £286.28",
+   "title": "Laser Engine Timing Tool Set for GM Ecotec 2.2/2.5L Engines, RRP \u00a3286.28",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "Liquidation of Premium Brand New Automotive Tools by Laser, Draper & Sealey",
@@ -4301,7 +4300,7 @@
    "topPick": false
   },
   {
-   "title": "Laser Engine Timing Tool Set for Renault DCi Engines, RRP £321.52",
+   "title": "Laser Engine Timing Tool Set for Renault DCi Engines, RRP \u00a3321.52",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "Liquidation of Premium Brand New Automotive Tools by Laser, Draper & Sealey",
@@ -4343,7 +4342,7 @@
    "topPick": false
   },
   {
-   "title": "Sealey VS5080 Diesel Engine Timing Overhaul Kit, RRP £250.00",
+   "title": "Sealey VS5080 Diesel Engine Timing Overhaul Kit, RRP \u00a3250.00",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "Liquidation of Premium Brand New Automotive Tools by Laser, Draper & Sealey",
@@ -4385,7 +4384,7 @@
    "topPick": false
   },
   {
-   "title": "Draper Expert 83635 5-Piece Torque Multiplier Kit, RRP £156",
+   "title": "Draper Expert 83635 5-Piece Torque Multiplier Kit, RRP \u00a3156",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "An Important Liquidation of High-End Premium Brand New Automotive Tools by Laser, Draper & Sealey",
@@ -4658,10 +4657,10 @@
    "mdm": null
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200 - Lot 1",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200 - Lot 1",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "country": "UK",
@@ -4677,13 +4676,13 @@
    "premium_note": "26% buyer's premium plus VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Mixed brand-new job-lot box at £12 current, minimum guaranteed RRP £200 stated, closing 29 Dec."
+   "pickReason": "Mixed brand-new job-lot box at \u00a312 current, minimum guaranteed RRP \u00a3200 stated, closing 29 Dec."
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200 - Lot 2",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200 - Lot 2",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "country": "UK",
@@ -4701,10 +4700,10 @@
    "topPick": false
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200 - Lot 3",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200 - Lot 3",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "country": "UK",
@@ -4722,10 +4721,10 @@
    "topPick": false
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200 - Lot 4",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200 - Lot 4",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "country": "UK",
@@ -4743,10 +4742,10 @@
    "topPick": false
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200 - Lot 5",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200 - Lot 5",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "country": "UK",
@@ -4836,7 +4835,7 @@
    "country": "US",
    "currency": "USD",
    "price_gbp": null,
-   "price_usd": 179.0,
+   "price_usd": 210,
    "price_type": "current_bid",
    "ends": "2026-12-25T22:40:00Z",
    "url": "https://www.liquidation.com/auction/view?id=21693431",
@@ -5329,7 +5328,7 @@
    "price_usd": null,
    "topPick": true,
    "mdm": null,
-   "pickReason": "Three Van Moof electric bikes at £10 opening, closing 11 Jan."
+   "pickReason": "Three Van Moof electric bikes at \u00a310 opening, closing 11 Jan."
   },
   {
    "title": "Rockrider 29in Mountain Bike EX PL 540 (lot 1), reserve not yet met",
@@ -5458,7 +5457,7 @@
    "mdm": null
   },
   {
-   "title": "100 x 1st Class Royal Mail Postage Stamps, face value £1.80 each (lot 34), reserve not yet met",
+   "title": "100 x 1st Class Royal Mail Postage Stamps, face value \u00a31.80 each (lot 34), reserve not yet met",
    "site": "William George",
    "auctioneer": "William George",
    "sale": "Liquidation, Retail and Trader Lots Auction",
@@ -5479,7 +5478,7 @@
    "mdm": null
   },
   {
-   "title": "GIGABYTE X870E AORUS ELITE WIFI7 Motherboard RRP £259, Supports AMD Ryzen 9000 CPUs",
+   "title": "GIGABYTE X870E AORUS ELITE WIFI7 Motherboard RRP \u00a3259, Supports AMD Ryzen 9000 CPUs",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "Gaming Goods: Corsair, AMD Ryzens, Synology, Gigabyte, Steam Decks and more",
@@ -5498,7 +5497,7 @@
    "price_usd": null,
    "topPick": true,
    "mdm": null,
-   "pickReason": "Gigabyte X870E motherboard at £25 current, RRP £259 stated, closing 27 Dec."
+   "pickReason": "Gigabyte X870E motherboard at \u00a325 current, RRP \u00a3259 stated, closing 27 Dec."
   },
   {
    "title": "150 x POWR Black AirPods Protective Cases",
@@ -5564,7 +5563,7 @@
    "topPick": false
   },
   {
-   "title": "BOXED ENGWE P275 SE EBIKE RRP £799 250W motor delivers strong power and meets EU road regulations",
+   "title": "BOXED ENGWE P275 SE EBIKE RRP \u00a3799 250W motor delivers strong power and meets EU road regulations",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "HIGH VALUE ELECTRIC BIKES IN VARIOUS DESIGNS, SPEC, AND COLOURS. PERFECT FOR CHRISTMAS. DELIVERY AVAILABLE",
@@ -5780,7 +5779,7 @@
    "sale": "HIGH VALUE REFURBISHED LAPTOPS FROM BRANDS SUCH AS LENOVO, MICROSOFT, SAMSUNG AND MANY MORE",
    "category": "Laptops",
    "location": "Dronfield",
-   "price_gbp": 100,
+   "price_gbp": 120,
    "price_type": "current_bid",
    "ends": "2026-12-30T20:17:00Z",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20281/lot-55d66aa3-14e0-47d3-ab8a-b52700cec564",
@@ -5816,7 +5815,7 @@
    "topPick": false
   },
   {
-   "title": "BOXED ENGWE EP-2 Pro Foldable Electric Bike - 750W Power | 13Ah Battery | 28mph Speed | 75mi Range RRP £999",
+   "title": "BOXED ENGWE EP-2 Pro Foldable Electric Bike - 750W Power | 13Ah Battery | 28mph Speed | 75mi Range RRP \u00a3999",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "HIGH VALUE ELECTRIC BIKES IN VARIOUS DESIGNS, SPEC, AND COLOURS. PERFECT FOR CHRISTMAS. DELIVERY AVAILABLE",
@@ -5837,7 +5836,7 @@
    "topPick": false
   },
   {
-   "title": "BOXED ENGWE T14 25OW Foldable Electric Bike City E-bike 1OAh 25km/h 8Okm RRP £549. 48V10AH Lithium battery.",
+   "title": "BOXED ENGWE T14 25OW Foldable Electric Bike City E-bike 1OAh 25km/h 8Okm RRP \u00a3549. 48V10AH Lithium battery.",
    "site": "BidSpotter",
    "auctioneer": "Supreme Auctions",
    "sale": "HIGH VALUE ELECTRIC BIKES IN VARIOUS DESIGNS, SPEC, AND COLOURS. PERFECT FOR CHRISTMAS. DELIVERY AVAILABLE",
@@ -5921,10 +5920,10 @@
    "topPick": false
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "price_gbp": 10,
@@ -5942,10 +5941,10 @@
    "topPick": false
   },
   {
-   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP £200",
+   "title": "Trade Job-Lot Box of Mixed Brand New Items From Major Online Retailer. Min Guaranteed RRP \u00a3200",
    "site": "William George",
    "auctioneer": "William George",
-   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP £200+",
+   "sale": "Brand New Retail Sale | No Reserve | Mystery Boxes | Sourced from a Major UK Retailer | RRP \u00a3200+",
    "category": "Stock",
    "location": "Ashton-under-Lyne",
    "price_gbp": 10,
@@ -6125,132 +6124,6 @@
    "premium_vat": true,
    "premium_note": "18% premium plus VAT",
    "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Apple iPhone 14 Pro Max 128GB Silver - Grade A",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Phones",
-   "location": "Colchester, Essex",
-   "price_gbp": 145,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T17:56:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-6351e03d-9f2c-4847-84d5-b51d00aeb3d9",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/47a48b56-9f82-4900-ba31-b51d00b836c7.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Samsung Galaxy S22 Ultra 512GB 5G Phantom Black - Grade A",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Phones",
-   "location": "Colchester, Essex",
-   "price_gbp": 80,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T18:03:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-e791d2f9-1977-4b5f-b67c-b51d00aeb7fc",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/f8f3edf0-5dae-4db2-bb80-b51d00b84178.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Apple iPhone 13 128GB Starlight - Grade A",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Phones",
-   "location": "Colchester, Essex",
-   "price_gbp": 52,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T18:04:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-48d4e31b-5c9a-4c47-a1f3-b51d00aeae7c",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/34574512-8ab8-432a-88a3-b51d00b84331.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Apple iPad Air 4th Gen 256GB Wi-Fi Sky Blue - Grade B",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Gadgets",
-   "location": "Colchester, Essex",
-   "price_gbp": 60,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T18:06:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-c3ffee81-b7e7-4b97-afb1-b51d00aeb921",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/99ecec63-102f-4b81-80ba-b51d00b8459c.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Samsung Galaxy Tab S7+ 128GB Wi-Fi Mystic Black - Grade B",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Gadgets",
-   "location": "Colchester, Essex",
-   "price_gbp": 40,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T18:05:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-cecc4eb1-9baa-46c0-846e-b51d00aeb94d",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/9b4dff8a-f296-4e45-9718-b51d00b84600.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": null,
-   "country": "UK",
-   "currency": "GBP",
-   "price_usd": null,
-   "topPick": false
-  },
-  {
-   "title": "Apple MacBook Air 13in 2020 Intel Core i3 8GB RAM 256GB SSD Silver - Grade B",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Major Retailer Returns! Christmas Is Here! (GS)",
-   "category": "Laptops",
-   "location": "Colchester, Essex",
-   "price_gbp": 74,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T18:07:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-10862ac2-a9a6-463e-a8da-b51d00aeba81",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/d1ec47bd-e8ff-4225-ad06-b51d00b84af9.jpg?h=175",
-   "premium_pct": 24,
-   "premium_vat": true,
-   "premium_note": "24% premium ex VAT incl. online commission; VAT on hammer 20%",
-   "mdm": "not stated",
    "country": "UK",
    "currency": "GBP",
    "price_usd": null,
@@ -6927,7 +6800,7 @@
    "premium_note": "21% + VAT plus 4% i-bidder fee + VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "iPhone 16e 128GB at £140 current, closing 5 Jan."
+   "pickReason": "iPhone 16e 128GB at \u00a3140 current, closing 5 Jan."
   },
   {
    "title": "Apple MacBook Air M2",
@@ -6969,27 +6842,6 @@
    "premium_vat": true,
    "premium_note": "21% + VAT plus 4% i-bidder fee + VAT",
    "mdm": "not stated",
-   "topPick": false
-  },
-  {
-   "title": "Sony PlayStation 5 Console - White",
-   "site": "i-bidder",
-   "auctioneer": "Castlers Auctions",
-   "sale": "Castlers auction (catalogue castle10177)",
-   "category": "Gadgets",
-   "location": "Colchester, Essex",
-   "country": "UK",
-   "currency": "GBP",
-   "price_gbp": 300,
-   "price_usd": null,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T17:56:00Z",
-   "url": "https://www.i-bidder.com/en-gb/auction-catalogues/castlers/catalogue-id-castle10177/lot-05200085-09c0-40f0-bb9e-b51d00aeb3d8",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2026/castle10177/images/544043f4-1741-49ad-80cc-b51d00b83723.jpg?h=175",
-   "premium_pct": null,
-   "premium_vat": null,
-   "premium_note": null,
-   "mdm": null,
    "topPick": false
   },
   {
@@ -7749,7 +7601,7 @@
    "topPick": false
   },
   {
-   "title": "LASER IGNITION COIL PULLERS – VOLKSWAGEN/AUDI",
+   "title": "LASER IGNITION COIL PULLERS \u2013 VOLKSWAGEN/AUDI",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "An Important Liquidation of High-End Premium Brand New Automotive Tools By Laser, Draper & Sealey",
@@ -7770,7 +7622,7 @@
    "topPick": false
   },
   {
-   "title": "LASER TIMING TOOL SET – VOLKSWAGEN/AUDI",
+   "title": "LASER TIMING TOOL SET \u2013 VOLKSWAGEN/AUDI",
    "site": "Universal Auctions Group",
    "auctioneer": "Universal Auctions Group Ltd",
    "sale": "An Important Liquidation of High-End Premium Brand New Automotive Tools By Laser, Draper & Sealey",
@@ -7809,6 +7661,91 @@
    "premium_vat": null,
    "premium_note": null,
    "mdm": "not stated",
+   "topPick": false
+  },
+  {
+   "title": "BOXED BOSCH GBH 4-32 4.7KG ELECTRIC SDS PLUS HAMMER DRILL 240V RRP \u00a3666.00",
+   "site": "BidSpotter",
+   "auctioneer": "Supreme Auctions",
+   "sale": "BOSCH POWER TOOLS SALE INCLUDING DRILLS, SAWS, MULTI TOOLS, GRINDERS AND MUCH MORE",
+   "category": "Tools",
+   "location": "Dronfield",
+   "country": "UK",
+   "currency": "GBP",
+   "price_gbp": 65,
+   "price_usd": null,
+   "price_type": "current_bid",
+   "ends": "2026-12-27T21:21:00Z",
+   "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20250/lot-ba43cc76-6cbc-4460-9552-b52300ab6e41",
+   "image": "https://cdn.globalauctionplatform.com/auctions-2026/suprem20250/images/b555ad4c-3dc4-4a90-8246-b52300abf8ab.jpg?w=1080&h=720",
+   "premium_pct": 26,
+   "premium_vat": true,
+   "premium_note": "26% ex VAT",
+   "mdm": null,
+   "topPick": true,
+   "pickReason": "Boxed Bosch GBH 4-32 SDS drill at \u00a365 current, RRP \u00a3666 stated, closing 27 Dec."
+  },
+  {
+   "title": "Apple iPhones, Mixed Models, 23 Units, Grade B/C, Norcross GA",
+   "site": "B-Stock",
+   "auctioneer": "B-Stock ITAD",
+   "sale": "US retailer liquidation. Sign-in required for fee-inclusive pricing and bidding; representative photos.",
+   "category": "Phones",
+   "location": "Norcross, GA",
+   "country": "US",
+   "currency": "USD",
+   "price_gbp": null,
+   "price_usd": 1955,
+   "price_type": "current_bid",
+   "ends": "2026-12-29T16:10:00Z",
+   "url": "https://bstock.com/buy/listings/details/6b2c04a36ae784c89153f2f8?categoryThreshold=10",
+   "image": "https://bstock.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fbfile-prod-assets-img%2Ftmp%2Fimg%2F547faf8d-5683-444b-9d39-c4be60cb3231-medium.jpg&w=3840&q=75",
+   "premium_pct": null,
+   "premium_vat": null,
+   "premium_note": "Premium and freight not publicly stated; sign-in for fee-inclusive pricing",
+   "mdm": null,
+   "topPick": false
+  },
+  {
+   "title": "5 Pallets of Hardware & More by Master Lock & More",
+   "site": "B-Stock",
+   "auctioneer": "Ace Hardware",
+   "sale": "US retailer liquidation. Sign-in required for fee-inclusive pricing and bidding; representative photos.",
+   "category": "Stock",
+   "location": "Princeton, IL",
+   "country": "US",
+   "currency": "USD",
+   "price_gbp": null,
+   "price_usd": 1292,
+   "price_type": "current_bid",
+   "ends": "2026-12-29T17:05:00Z",
+   "url": "https://bstock.com/buy/listings/details/6b2bf373abc5c0ff8948488d",
+   "image": "https://bstock.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fbfile-prod-assets-img%2Ftmp%2Fimg%2F6ff516fc-f360-4784-b80f-b2f64f82c293-medium.jpg&w=3840&q=75",
+   "premium_pct": null,
+   "premium_vat": null,
+   "premium_note": "Premium and freight not publicly stated; sign-in for fee-inclusive pricing",
+   "mdm": null,
+   "topPick": false
+  },
+  {
+   "title": "6 Pallets of Paper, Toners/Other Imaging, Clean/Personal Care & More",
+   "site": "B-Stock",
+   "auctioneer": "ODP Business Solutions",
+   "sale": "US retailer liquidation. Sign-in required for fee-inclusive pricing and bidding; representative photos.",
+   "category": "Office",
+   "location": "Kent, WA",
+   "country": "US",
+   "currency": "USD",
+   "price_gbp": null,
+   "price_usd": 100,
+   "price_type": "current_bid",
+   "ends": "2026-12-29T18:00:00Z",
+   "url": "https://bstock.com/buy/listings/details/6b259dcf2ac5b3dbde509f95",
+   "image": "https://bstock.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fbfile-prod-assets-img%2Ftmp%2Fimg%2Fc477af33-3500-479f-80b5-742329e79c38-medium.jpg&w=3840&q=75",
+   "premium_pct": null,
+   "premium_vat": null,
+   "premium_note": "Premium and freight not publicly stated; sign-in for fee-inclusive pricing",
+   "mdm": null,
    "topPick": false
   }
  ],

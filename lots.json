@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:34:35.849167+00:00",
+ "updated": "2026-12-26T20:23:36.624400+00:00",
  "lots": [
   {
    "title": "2009 Toyota RAV4",
@@ -11,7 +11,7 @@
    "country": "US",
    "currency": "USD",
    "price_gbp": null,
-   "price_usd": 2390,
+   "price_usd": 2425,
    "price_type": "current_bid",
    "ends": "2026-12-26T23:00:00Z",
    "url": "https://www.govdeals.com/en/asset/317/29786",
@@ -44,7 +44,7 @@
    "topPick": false
   },
   {
-   "price_gbp": 72,
+   "price_gbp": 82,
    "price_usd": null,
    "mdm": null,
    "topPick": false,
@@ -86,7 +86,7 @@
    "topPick": false
   },
   {
-   "topPick": true,
+   "topPick": false,
    "mdm": null,
    "premium_vat": true,
    "price_gbp": 28,
@@ -104,8 +104,7 @@
    "country": "UK",
    "currency": "GBP",
    "premium_pct": 24,
-   "premium_note": "24% ex VAT",
-   "pickReason": "iPhone 12 mini 64GB unlocked at £28, closing 27 Dec."
+   "premium_note": "24% ex VAT"
   },
   {
    "auctioneer": "Castlers Auctions",
@@ -441,7 +440,8 @@
    "premium_vat": true,
    "premium_note": "24% ex VAT (Additional fees)",
    "mdm": null,
-   "topPick": false
+   "topPick": true,
+   "pickReason": "Pixel 6a 128GB unlocked at £26 current, closing 27 Dec."
   },
   {
    "title": "Apple iPad 8th Generation (2020) 128GB Wi-Fi Space Grey",
@@ -483,7 +483,8 @@
    "premium_vat": true,
    "premium_note": "24% ex VAT",
    "mdm": null,
-   "topPick": false
+   "topPick": true,
+   "pickReason": "Galaxy S22 Ultra 256GB unlocked at £54 current, closing 27 Dec."
   },
   {
    "title": "Apple iPad Air 4th Generation (2020) 256GB Wi-Fi Space Grey",
@@ -570,7 +571,7 @@
    "premium_note": "24% premium plus VAT"
   },
   {
-   "price_gbp": 76,
+   "price_gbp": 78,
    "price_usd": null,
    "mdm": null,
    "topPick": false,
@@ -4856,7 +4857,7 @@
    "country": "US",
    "currency": "USD",
    "price_gbp": null,
-   "price_usd": 2875.0,
+   "price_usd": 2900,
    "price_type": "current_bid",
    "ends": "2026-12-28T16:01:00Z",
    "url": "https://bstock.com/buy/listings/details/6b295f841b6c51609f98a9a4",
@@ -5432,9 +5433,8 @@
    "country": "UK",
    "currency": "GBP",
    "price_usd": null,
-   "topPick": true,
-   "mdm": null,
-   "pickReason": "Gigabyte X870E motherboard at £25 current, RRP £259 stated, closing 27 Dec."
+   "topPick": false,
+   "mdm": null
   },
   {
    "title": "150 x POWR Black AirPods Protective Cases",
@@ -7578,7 +7578,7 @@
    "premium_note": "26% ex VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Boxed Bosch GBH 4-32 SDS hammer drill at £65 current, closing 27 Dec."
+   "pickReason": "Boxed Bosch GBH 4-32 SDS hammer drill at £65 current, RRP £666 stated, closing 27 Dec."
   },
   {
    "title": "Apple iPhones, Mixed Models, 23 Units, Grade B/C, Norcross GA",

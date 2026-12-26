@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:32:13.424130+00:00",
+ "updated": "2026-12-26T08:52:22.554574+00:00",
  "lots": [
   {
    "title": "Lot of 10 Assorted Office and Guest Chairs",
@@ -65,7 +65,7 @@
    "topPick": false
   },
   {
-   "price_gbp": 58,
+   "price_gbp": 60,
    "price_usd": null,
    "mdm": null,
    "topPick": false,
@@ -126,7 +126,7 @@
    "currency": "GBP",
    "premium_pct": 24,
    "premium_note": "24% ex VAT",
-   "pickReason": "iPhone 12 mini 64GB unlocked at \u00a328 opening, closing 27 Dec."
+   "pickReason": "iPhone 12 mini 64GB unlocked at \u00a328 current, closing 27 Dec."
   },
   {
    "auctioneer": "Castlers Auctions",
@@ -943,8 +943,7 @@
    "premium_vat": true,
    "premium_note": "26% ex. VAT",
    "mdm": null,
-   "topPick": true,
-   "pickReason": "Synology DS423 4-bay NAS at \u00a315 current, RRP \u00a3349 stated, closing 27 Dec."
+   "topPick": false
   },
   {
    "topPick": false,
@@ -4615,27 +4614,6 @@
    "topPick": false
   },
   {
-   "title": "Lot of 30 iPhones 6 Plus/6s Plus/7 Plus Mixed 16-128GB Unlocked Grade C As-Is",
-   "site": "GovDeals",
-   "auctioneer": "Ambassador Kingdom (commercial seller)",
-   "sale": "Commercial seller, not government surplus",
-   "category": "Phones",
-   "location": "Brighton, CO",
-   "country": "US",
-   "currency": "USD",
-   "price_gbp": null,
-   "price_usd": 750.0,
-   "price_type": "current_bid",
-   "ends": "2026-12-26T05:58:00Z",
-   "url": "https://www.govdeals.com/en/asset/5/32292",
-   "image": "https://webassets.lqdt1.com/assets/photos/32292/32292_5_c8a18fe2-0b0e-46f0-a9ac-4532cc2f5063.jpg?cb=261222010727&h=480&webp=true",
-   "premium_pct": 12.5,
-   "premium_vat": null,
-   "premium_note": "12.5% buyer's premium",
-   "topPick": false,
-   "mdm": null
-  },
-  {
    "title": "2016 Chevrolet Tahoe Police 4WD",
    "site": "GovDeals",
    "auctioneer": "Morristown Fire Department",
@@ -4822,27 +4800,6 @@
    "premium_pct": 8,
    "premium_vat": false,
    "premium_note": "8% buyer's premium; manifest caution",
-   "mdm": null,
-   "topPick": false
-  },
-  {
-   "title": "60X New Mens Quartz Watches Luxury Style Stainless Steel Racing Watch",
-   "site": "Liquidation.com",
-   "auctioneer": "wholesalez (marketplace seller)",
-   "sale": "US surplus/returns, not insolvency. Manifest accuracy varies, verify before bidding.",
-   "category": "Watches",
-   "location": "Staten Island, NY",
-   "country": "US",
-   "currency": "USD",
-   "price_gbp": null,
-   "price_usd": 210,
-   "price_type": "current_bid",
-   "ends": "2026-12-25T22:40:00Z",
-   "url": "https://www.liquidation.com/auction/view?id=21693431",
-   "image": "/images/liquidation-21693431.webp",
-   "premium_pct": 11,
-   "premium_vat": false,
-   "premium_note": "11% buyer's premium; manifest caution",
    "mdm": null,
    "topPick": false
   },
@@ -6388,7 +6345,7 @@
    "sale": "US retailer liquidation. Sign-in required for fee-inclusive pricing and bidding; representative photos.",
    "category": "Laptops",
    "location": "Norcross, GA",
-   "price_usd": 1360,
+   "price_usd": 1075,
    "price_type": "current_bid",
    "ends": "2026-12-29T16:45:00Z",
    "url": "https://bstock.com/buy/listings/details/6b2c0e02abc5c0ff894ab72c",
@@ -6724,7 +6681,7 @@
    "sale": "Surplus/returns wholesale lot (not insolvency), manifest caution: verify manifest/condition before bidding",
    "category": "Tools",
    "location": "Pittston, PA",
-   "price_usd": 250,
+   "price_usd": 260,
    "price_type": "current_bid",
    "ends": "2026-12-26T15:30:00Z",
    "url": "https://www.liquidation.com/auction/view?id=21683728",
@@ -7072,27 +7029,6 @@
    "premium_pct": 26,
    "premium_vat": true,
    "premium_note": "26% premium ex VAT",
-   "mdm": null,
-   "topPick": false
-  },
-  {
-   "title": "Mystery Job Lot",
-   "site": "William George",
-   "auctioneer": "William George",
-   "sale": "William George auction (catalogue wi416960)",
-   "category": "Stock",
-   "location": "Peterborough",
-   "country": "UK",
-   "currency": "GBP",
-   "price_gbp": 30,
-   "price_usd": null,
-   "price_type": "opening_bid",
-   "ends": "2027-01-13",
-   "url": "https://auctions.williamgeorge.com/auctions/9877/wi416960/lot-details/5d6eb63c-0c33-4d26-8c41-b529009ac331",
-   "image": "https://cdn.globalauctionplatform.com/auctions-2027/wi416960/images/51c713a1-712c-424e-94e4-b529009fccc9.jpg?h=175",
-   "premium_pct": null,
-   "premium_vat": null,
-   "premium_note": null,
    "mdm": null,
    "topPick": false
   },

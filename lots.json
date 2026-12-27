@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-26T20:23:36.624400+00:00",
+ "updated": "2026-12-27T09:05:38.169834+00:00",
  "lots": [
-  {
-   "title": "2009 Toyota RAV4",
-   "site": "GovDeals",
-   "auctioneer": "GovDeals",
-   "sale": "Now Towing Inc, commercial impound/towing seller, abandoned vehicle, clean VA title",
-   "category": "Vehicles",
-   "location": "Chantilly, Virginia",
-   "country": "US",
-   "currency": "USD",
-   "price_gbp": null,
-   "price_usd": 2425,
-   "price_type": "current_bid",
-   "ends": "2026-12-26T23:00:00Z",
-   "url": "https://www.govdeals.com/en/asset/317/29786",
-   "image": "https://webassets.lqdt1.com/assets/photos/29786/29786_317_055f3996-3a9c-467a-81f5-100e3ca2e989.jpg",
-   "premium_pct": 12.5,
-   "premium_vat": null,
-   "premium_note": "12.5% buyer's premium stated on lot page, taxes added at payment",
-   "mdm": null,
-   "topPick": false
-  },
-  {
-   "title": "Pallet of General Electronics",
-   "site": "GovDeals",
-   "auctioneer": "U.S. Army Corps of Engineers, Tulsa District",
-   "sale": "Government surplus",
-   "category": "Stock",
-   "location": "Oklahoma City, OK",
-   "country": "US",
-   "currency": "USD",
-   "price_gbp": null,
-   "price_usd": 350.0,
-   "price_type": "current_bid",
-   "ends": "2026-12-27T03:30:00Z",
-   "url": "https://www.govdeals.com/en/asset/2300/28050",
-   "image": "https://webassets.lqdt1.com/assets/photos/28050/28050_2300_4e02f377-f9b0-41b5-8473-9d50ddeb6814.jpg?cb=261216102544&h=480&webp=true",
-   "premium_pct": 12.5,
-   "premium_vat": null,
-   "premium_note": "12.5% buyer's premium",
-   "mdm": null,
-   "topPick": false
-  },
   {
    "price_gbp": 82,
    "price_usd": null,
@@ -441,7 +399,7 @@
    "premium_note": "24% ex VAT (Additional fees)",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Pixel 6a 128GB unlocked at £26 current, closing 27 Dec."
+   "pickReason": "Pixel 6a 128GB unlocked at £26 current, closing today 27 Dec."
   },
   {
    "title": "Apple iPad 8th Generation (2020) 128GB Wi-Fi Space Grey",
@@ -484,7 +442,7 @@
    "premium_note": "24% ex VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Galaxy S22 Ultra 256GB unlocked at £54 current, closing 27 Dec."
+   "pickReason": "Galaxy S22 Ultra 256GB unlocked at £54 current, closing today 27 Dec."
   },
   {
    "title": "Apple iPad Air 4th Generation (2020) 256GB Wi-Fi Space Grey",
@@ -791,7 +749,7 @@
    "premium_note": "26% ex VAT incl. online commission",
    "premium_pct": 26,
    "premium_vat": true,
-   "price_gbp": 45,
+   "price_gbp": 50,
    "price_type": "current_bid",
    "price_usd": null,
    "sale": "Gaming Goods: Corsair, AMD, Synology, Gigabyte, Steam Decks and more",
@@ -799,7 +757,7 @@
    "title": "SYNOLOGY Diskstation DS725+ RRP £899, up to 140 TB raw storage with expansion unit",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20215/lot-bf4564f1-ebb4-4d16-95ec-b520010c8f2e",
    "topPick": true,
-   "pickReason": "Synology DS725+ NAS at £45 current, RRP £899 stated, closing 27 Dec."
+   "pickReason": "Synology DS725+ NAS at £50 current, RRP £899 stated, closing today 27 Dec."
   },
   {
    "title": "SABRENT Steam Deck Dock, 6-in-1 with HDMI 4K@60Hz",
@@ -864,7 +822,7 @@
    "premium_note": "26% ex VAT"
   },
   {
-   "topPick": false,
+   "topPick": true,
    "mdm": null,
    "premium_vat": true,
    "price_gbp": 45,
@@ -882,7 +840,8 @@
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20215/lot-7fb60b30-93f0-4622-be1a-b520010c8f30",
    "image": "https://cdn.globalauctionplatform.com/auctions-2026/suprem20215/images/3110d4ad-06dd-4149-87c1-b520010cce0a.jpg?h=175",
    "premium_pct": 26,
-   "premium_note": "26% commission plus VAT; VAT on hammer 20%"
+   "premium_note": "26% commission plus VAT; VAT on hammer 20%",
+   "pickReason": "Anker Prime TB5 14-in-1 dock at £45 current, RRP £399 stated, closing today 27 Dec."
   },
   {
    "title": "UGREEN Steam Deck Dock 9-in-1, 4K@120Hz",
@@ -1019,7 +978,7 @@
    "location": "Dronfield",
    "country": "UK",
    "currency": "GBP",
-   "price_gbp": 160,
+   "price_gbp": 310,
    "price_usd": null,
    "price_type": "current_bid",
    "ends": "2026-12-27T20:05:00Z",
@@ -1029,8 +988,7 @@
    "premium_vat": true,
    "premium_note": "26% ex. VAT",
    "mdm": null,
-   "topPick": true,
-   "pickReason": "Sapphire RX 9060 XT 16GB at £160 current, RRP £725 stated, closing 27 Dec."
+   "topPick": false
   },
   {
    "topPick": false,
@@ -7567,7 +7525,7 @@
    "location": "Dronfield",
    "country": "UK",
    "currency": "GBP",
-   "price_gbp": 65,
+   "price_gbp": 100,
    "price_usd": null,
    "price_type": "current_bid",
    "ends": "2026-12-27T21:21:00Z",
@@ -7578,7 +7536,7 @@
    "premium_note": "26% ex VAT",
    "mdm": null,
    "topPick": true,
-   "pickReason": "Boxed Bosch GBH 4-32 SDS hammer drill at £65 current, RRP £666 stated, closing 27 Dec."
+   "pickReason": "Boxed Bosch GBH 4-32 SDS hammer drill at £100 current, RRP £666 stated, closing today 27 Dec."
   },
   {
    "title": "Apple iPhones, Mixed Models, 23 Units, Grade B/C, Norcross GA",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:32:16.650195+00:00",
+ "updated": "2026-12-28T12:31:09.636618+00:00",
  "lots": [
   {
    "topPick": false,
@@ -3701,7 +3701,7 @@
    "country": "US",
    "currency": "USD",
    "price_gbp": null,
-   "price_usd": 3000,
+   "price_usd": 3025,
    "price_type": "current_bid",
    "ends": "2026-12-28T16:01:00Z",
    "url": "https://bstock.com/buy/listings/details/6b295f841b6c51609f98a9a4",
@@ -4370,7 +4370,7 @@
    "sale": "APPLE IMACS, IPODS, IPADS, APPLE KEYBOARDS, POWER PORTS AND MORE HIGH END TECH",
    "category": "Office",
    "location": "Dronfield",
-   "price_gbp": 25,
+   "price_gbp": 40,
    "price_type": "current_bid",
    "ends": "2026-12-28T20:01:00Z",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/supremeauctions/catalogue-id-suprem20238/lot-d8320af4-c45c-473d-b456-b5220179802d",
@@ -4383,7 +4383,7 @@
    "currency": "GBP",
    "price_usd": null,
    "topPick": true,
-   "pickReason": "Apple iMac 21-inch at £25 current, closing tonight 28 Dec."
+   "pickReason": "Apple iMac 21-inch at £40 current, closing tonight 28 Dec."
   },
   {
    "title": "4 X Apple iPod Touch 6g A1574 1GB RAM 4\" Screen with A8, 64-bit processor and 16GB storage COLOUR: SPACE GREY (LOC: S/R-FF1003-1P)",
@@ -5471,7 +5471,7 @@
    "price_gbp": 800,
    "price_usd": null,
    "price_type": "current_bid",
-   "ends": "2026-12-28T10:05:00Z",
+   "ends": "2026-12-28T13:05:00Z",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/cambridgeshire/catalogue-id-camauc10137/lot-1e08a243-3cb9-4079-be54-b52000ae266b",
    "image": "https://cdn.globalauctionplatform.com/auctions-2026/camauc10137/images/b66f9bc2-84bd-406d-9b9c-b52000b335b1.jpg?h=175",
    "premium_pct": null,
@@ -5513,7 +5513,7 @@
    "price_gbp": 900,
    "price_usd": null,
    "price_type": "current_bid",
-   "ends": "2026-12-28T10:06:00Z",
+   "ends": "2026-12-28T13:06:00Z",
    "url": "https://www.bidspotter.co.uk/en-gb/auction-catalogues/cambridgeshire/catalogue-id-camauc10137/lot-2287b4ac-6d42-4d8b-8a98-b52000ae2670",
    "image": "https://cdn.globalauctionplatform.com/auctions-2026/camauc10137/images/230dc5fe-d390-49ec-993e-b52000b2a5f8.jpg?h=175",
    "premium_pct": null,
